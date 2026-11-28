@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+FinClarity_AI_Cursor_Build_Prompt.md
+premium_technical_saas_website_master_prompt.md
