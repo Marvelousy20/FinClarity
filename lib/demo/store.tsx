@@ -77,7 +77,7 @@ type Action =
   | { type: "sign-in-sample" }
   | { type: "sign-out" }
   | { type: "update-account"; name: string; email: string }
-  | { type: "set-profile"; profile: BusinessProfile }
+  | { type: "set-profile"; profile: Partial<BusinessProfile> }
   | { type: "set-step"; step: 1 | 2 | 3 }
   | { type: "set-setup"; choice: SetupChoice }
   | { type: "complete-onboarding" }
