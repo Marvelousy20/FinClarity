@@ -131,12 +131,12 @@ export function ImportWorkspace() {
   return (
     <div className="grid gap-8">
       <PageHeader
-        eyebrow="Records"
-        title="Import and review"
-        description="Choose a file to rehearse the pipeline, then confirm the Bloom Fashion sample. Files stay in this browser. They are not extracted."
+        eyebrow="Upload"
+        title="Give the analyst your files"
+        description="Upload the statements, receipts, invoices and spreadsheets you already have. Files stay in this browser and are not extracted. You confirm a sample line only when the reading is uncertain."
       />
       <DemoNote>
-        The sample statement stands for 142 extracted lines. This queue shows the lines that need a decision, including 8 spreadsheet rows. Confirming a line does not recalculate the November dashboard totals.
+        The sample statement stands for 142 lines the analyst would read. This queue is the lines it is unsure about, including 8 spreadsheet rows. Confirming a line does not recalculate the November briefing totals.
       </DemoNote>
 
       <section className="grid gap-px border border-border bg-border lg:grid-cols-2">
@@ -151,7 +151,7 @@ export function ImportWorkspace() {
       </section>
 
       <section className="border border-border bg-surface p-5 sm:p-6">
-        <h2 className="text-lg font-medium">Add a file</h2>
+        <h2 className="text-lg font-medium">Upload a file you already have</h2>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           Bank statements: PDF, CSV, Excel. Receipts: JPG, PNG, PDF. Sales records and invoices: Excel, CSV, PDF. Up to 10 MB each.
         </p>
@@ -221,7 +221,7 @@ export function ImportWorkspace() {
             }}
             disabled={phase === "running"}
           >
-            {phase === "running" ? "Running demo…" : "Run demo processing"}
+            {phase === "running" ? "Reading the sample…" : "Show a sample reading"}
           </Button>
         </div>
         <ol className="mt-6 grid gap-2" aria-live="polite">
@@ -257,7 +257,7 @@ export function ImportWorkspace() {
       <section className="grid gap-4">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <h2 className="text-lg font-medium">Transaction review</h2>
+            <h2 className="text-lg font-medium">Lines the analyst is unsure about</h2>
             <p className="mt-1 text-sm text-muted-foreground">
               {statementCount} statement lines and {sheetCount} spreadsheet rows in this queue. {visible.length} shown.
             </p>

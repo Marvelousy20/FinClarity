@@ -23,9 +23,9 @@ export const siteConfig = {
     mark: "AI",
     tagline: "Know your numbers. Grow your business.",
     description:
-      "FinClarity helps business owners turn financial records into clear answers about profit, expenses and cash, without accounting expertise.",
+      "FinClarity is an AI financial analyst for business owners. Upload the records you already have. It shows where the money goes, which costs look heavy, what the risks are, and how profit could improve.",
     statement:
-      "Read-only financial intelligence for business owners. FinClarity analyses records. It does not move, hold, lend or invest money.",
+      "A virtual financial analyst for business owners. Upload existing records. FinClarity explains where the money goes, what looks risky, and how profit could improve. It does not move money.",
   },
   navbar: {
     transparent: true,
@@ -70,12 +70,12 @@ export const siteConfig = {
         {
           label: "How it works",
           href: "/#how-it-works",
-          description: "From a file to a decision",
+          description: "Upload records. Get answers.",
         },
         {
           label: "Features",
           href: "/#features",
-          description: "Dashboard, review, advisor, reports",
+          description: "Findings, risks, and decisions",
         },
         {
           label: "Industries",
@@ -92,7 +92,7 @@ export const siteConfig = {
         {
           label: "About",
           href: "/about",
-          description: "What FinClarity is, and what it refuses to do",
+          description: "A virtual financial analyst for owners",
         },
         {
           label: "FAQ",
@@ -132,18 +132,18 @@ export const siteConfig = {
     ],
   },
   hero: {
-    eyebrow: "01  /  Financial intelligence",
-    title: "Understand your money. Build a better business.",
+    eyebrow: "01  /  Virtual financial analyst",
+    title: "Know your numbers. Grow your business.",
     description:
-      "FinClarity turns statements, receipts, invoices and spreadsheets into plain answers about profit, expenses and cash. You do not need to be an accountant. The product reads records. It does not move money.",
+      "Upload the bank statements, receipts, invoices and spreadsheets you already have. FinClarity reads them, finds where the money goes, flags heavy costs and risks, and explains how profit could improve — in plain language, without an accounting background.",
   },
 };
 
 export const appNavigation = [
-  { label: "Overview", href: "/dashboard" },
-  { label: "Import records", href: "/dashboard/import" },
-  { label: "AI advisor", href: "/dashboard/advisor" },
-  { label: "Decision simulator", href: "/dashboard/simulator" },
+  { label: "Briefing", href: "/dashboard" },
+  { label: "Upload", href: "/dashboard/import" },
+  { label: "Analyst", href: "/dashboard/advisor" },
+  { label: "Decisions", href: "/dashboard/simulator" },
   { label: "Reports", href: "/dashboard/reports" },
   { label: "Experts", href: "/dashboard/experts" },
   { label: "Settings", href: "/dashboard/settings" },

@@ -9,9 +9,9 @@ export function TechnicalSection() {
         <div className="lg:col-span-5">
           <SectionIntro
             index="06"
-            label="How the numbers are made"
-            title="Software calculates. The advisor explains."
-            description="A language model does not add the totals. It can describe a result the calculation engine already produced, including what the records leave out."
+            label="Why a finding can be trusted"
+            title="Every answer stays tied to the records."
+            description="The analyst names a figure and where it came from. Totals are added in software. A language model does not invent the arithmetic, and incomplete records stay labelled as estimates."
           />
         </div>
         <div className="lg:col-span-7">

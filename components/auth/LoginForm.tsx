@@ -23,7 +23,7 @@ export function LoginForm() {
     <div className="grid gap-6">
       <div>
         <p className="eyebrow">Sign in</p>
-        <h1 className="mt-3 text-3xl font-medium tracking-[-0.03em]">Welcome back.</h1>
+        <h1 className="mt-3 text-3xl font-medium tracking-[-0.03em]">Your briefing is in this browser.</h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           This is a browser demo. The password is checked for length only and is not stored or sent anywhere. It does not prove who you are.
         </p>

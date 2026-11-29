@@ -30,7 +30,7 @@ export function SignupForm() {
     <div className="grid gap-6">
       <div>
         <p className="eyebrow">Create account</p>
-        <h1 className="mt-3 text-3xl font-medium tracking-[-0.03em]">Start a free analysis.</h1>
+        <h1 className="mt-3 text-3xl font-medium tracking-[-0.03em]">Meet your analyst.</h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           {planName
             ? `The account lives in this browser only. Your password is not saved. Payment is not collected, including the ${planName} plan you selected.`
@@ -64,7 +64,7 @@ export function SignupForm() {
         <Field label="Confirm password" htmlFor="signup-confirm" error={errors.confirm}>
           <input type="password" value={confirm} onChange={(event) => setConfirm(event.target.value)} className={controlClass} autoComplete="new-password" />
         </Field>
-        <Button type="submit">Continue to business setup</Button>
+        <Button type="submit">Continue</Button>
       </form>
       <p className="text-sm text-muted-foreground">
         Already created a demo account?{" "}

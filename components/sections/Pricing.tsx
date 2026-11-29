@@ -18,7 +18,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean }) {
           <SectionIntro
             index="08"
             label="Pricing hypothesis"
-            title="Three proposed plans. No payment is taken here."
+            title="A proposed price for a monthly analyst."
             description={pricingNote}
           />
           <div className="flex w-fit border border-border" role="group" aria-label="Billing period">

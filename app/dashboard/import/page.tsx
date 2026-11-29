@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ImportWorkspace } from "@/components/import/ImportWorkspace";
 
-export const metadata: Metadata = { title: "Import records" };
+export const metadata: Metadata = { title: "Upload" };
 
 export default function ImportPage() {
   return (

@@ -1,6 +1,6 @@
 # FinClarity AI
 
-Read-only financial intelligence for small businesses. This repository is a Next.js frontend with a browser demo. It does not move money, and it does not call a bank, a model, or a document service.
+An AI financial analyst for business owners. Upload the records you already have and get a plain-language briefing on where money goes, which costs look heavy, and how profit could improve. This repository is a Next.js frontend with a browser demo. It does not move money, and it does not call a bank, a model, or a document service.
 
 ## Edit the product
 

@@ -80,8 +80,8 @@ export function Overview() {
     <div className="grid gap-8">
       <PageHeader
         eyebrow={month.label}
-        title={`${demo.profile.name || "Business"} overview`}
-        description="Revenue, operating expenses, estimated profit and cash are separate. A fuller bank balance is not a better month."
+        title={`${demo.profile.name || "Business"} briefing`}
+        description="What this month is saying, then the figures behind it. Profit, cash and revenue stay separate, so a fuller bank balance is not read as a better month."
       />
       <DemoNote>{SAMPLE_DISCLAIMER}</DemoNote>
 
@@ -96,11 +96,25 @@ export function Overview() {
           Compare with the previous month
         </label>
         <Link href="/dashboard/import?status=needs_review" className="link-underline text-sm">
-          {needsReview} lines still need review
+          {needsReview} lines the analyst is unsure about
         </Link>
       </div>
 
-      <section aria-label="Summary metrics" className="grid gap-px border border-border bg-border sm:grid-cols-2 xl:grid-cols-5">
+      <section aria-label="What the analyst would say" className="grid gap-4 lg:grid-cols-3">
+        {insights.map((insight) => (
+          <Card key={insight.id} className="flex flex-col p-5">
+            <p className="eyebrow">Analyst · sample</p>
+            <h2 className="mt-3 text-lg font-medium tracking-[-0.02em]">{insight.title}</h2>
+            <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{insight.body}</p>
+            <p className="mt-4 text-xs text-muted-foreground">Source: {insight.source}</p>
+            <Link href={insight.href} className="link-underline mt-3 text-sm font-medium">
+              See the figures behind this
+            </Link>
+          </Card>
+        ))}
+      </section>
+
+      <section aria-label="Figures behind the briefing" className="grid gap-px border border-border bg-border sm:grid-cols-2 xl:grid-cols-5">
         {metrics.map((metric) => (
           <article key={metric.label} className="bg-surface p-4 sm:p-5">
             <h2 className="text-sm text-muted-foreground">{metric.label}</h2>
@@ -131,20 +145,6 @@ export function Overview() {
             </p>
           )}
         </Card>
-      </section>
-
-      <section className="grid gap-4 lg:grid-cols-3">
-        {insights.map((insight) => (
-          <Card key={insight.id} className="flex flex-col p-5">
-            <p className="eyebrow">Insight · sample</p>
-            <h2 className="mt-3 text-lg font-medium tracking-[-0.02em]">{insight.title}</h2>
-            <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{insight.body}</p>
-            <p className="mt-4 text-xs text-muted-foreground">Source: {insight.source}</p>
-            <Link href={insight.href} className="link-underline mt-3 text-sm font-medium">
-              Inspect the supporting records
-            </Link>
-          </Card>
-        ))}
       </section>
 
       <section className="grid gap-px border border-border bg-border lg:grid-cols-3">
@@ -192,9 +192,9 @@ export function Overview() {
               </dd>
             </div>
             <div>
-              <dt className="text-muted-foreground">Review progress</dt>
+              <dt className="text-muted-foreground">Lines still open</dt>
               <dd className="mt-1">
-                {confirmed} of {demo.transactions.length} sample lines are confirmed or marked personal. {needsReview} still need a decision.
+                The analyst is waiting on {needsReview} of {demo.transactions.length} sample lines. {confirmed} are already confirmed or marked personal.
               </dd>
             </div>
             <div>

@@ -38,9 +38,9 @@ export function SimulatorPanel() {
   return (
     <div className="grid gap-8">
       <PageHeader
-        eyebrow="Simulator"
-        title="Test a decision against the November sample."
-        description="Change the assumptions and the projected profit updates immediately. This is a scenario, not a forecast and not a guarantee."
+        eyebrow="Decisions"
+        title="See what a decision would do to profit."
+        description="Try a hire, more advertising, or a change in sales. Projected profit updates from the November sample. This is a scenario, not a forecast and not a guarantee."
       />
       <DemoNote>
         Existing operating costs stay constant. Revenue grows by the rate you set, then the extra costs are deducted. The sample defaults produce a projected profit of ₦815,000.

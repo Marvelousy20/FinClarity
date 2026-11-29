@@ -19,7 +19,7 @@ export function Hero() {
       <Container className="relative grid items-center gap-14 py-16 sm:py-20 lg:grid-cols-12 lg:gap-10 lg:py-28">
         <Stagger immediate className="lg:col-span-6">
           <p className="eyebrow text-foreground/70">{hero.eyebrow}</p>
-          <h1 className="mt-5 max-w-[12ch] text-[clamp(2.6rem,6.2vw,5.4rem)] font-medium leading-[0.94] tracking-[-0.045em] text-balance">
+          <h1 className="mt-5 max-w-[19ch] text-[clamp(2.6rem,6.2vw,5.4rem)] font-medium leading-[0.94] tracking-[-0.045em] text-balance">
             {hero.title}
           </h1>
           <p className="mt-6 max-w-md text-[17px] leading-relaxed text-muted-foreground">{hero.description}</p>

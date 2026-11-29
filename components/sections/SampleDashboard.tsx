@@ -42,8 +42,14 @@ export function SampleDashboard() {
   return (
     <div className="border border-foreground/15 bg-surface">
       <div className="flex items-center justify-between gap-3 border-b border-border px-4 py-3">
-        <p className="eyebrow text-foreground">Sample · {SAMPLE_BUSINESS}</p>
+        <p className="eyebrow text-foreground">Sample briefing · {SAMPLE_BUSINESS}</p>
         <p className="font-mono text-[11px] tracking-[0.14em] text-muted-foreground">NOV 2026</p>
+      </div>
+      <div className="border-b border-border px-4 py-4">
+        <p className="eyebrow">What the analyst would say</p>
+        <p className="mt-2 text-sm leading-relaxed text-foreground/85">
+          Marketing is 15% of operating costs. Cash covers under a month of expenses. Estimated profit is {formatCompact(profit)}, and it is still an estimate.
+        </p>
       </div>
       <div className="grid grid-cols-2">
         {metrics.map((metric) => {

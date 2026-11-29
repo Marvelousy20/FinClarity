@@ -13,7 +13,7 @@ export function FAQ({ showIntro = true }: { showIntro?: boolean }) {
       <Container className="grid gap-12 lg:grid-cols-12">
         {showIntro ? (
           <div className="lg:col-span-4">
-            <SectionIntro index="10" label="FAQ" title="Straight answers before you upload a statement." />
+            <SectionIntro index="10" label="FAQ" title="The questions owners ask before they upload a file." />
           </div>
         ) : null}
         <div className={showIntro ? "lg:col-span-8" : "lg:col-span-12"}>

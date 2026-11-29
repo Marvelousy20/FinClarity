@@ -34,9 +34,9 @@ export function AdvisorPanel() {
   return (
     <div className="grid gap-8">
       <PageHeader
-        eyebrow="Advisor"
-        title="Ask about the sample, not a live model."
-        description="Answers use the Bloom Fashion November figures. The arithmetic is done in the app. The wording is a prepared demo response."
+        eyebrow="Analyst"
+        title="Ask the question you actually have."
+        description="Where the money went, which costs look heavy, whether a hire fits. Answers use the Bloom Fashion November figures. This is a prepared demo, not a live model. The arithmetic is done in the app."
       />
       <DemoNote>
         This is not a live analysis. Type “simulate error” if you want to see the failure state. Nothing is sent to an AI provider.

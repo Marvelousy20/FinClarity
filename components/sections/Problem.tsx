@@ -11,8 +11,8 @@ export function Problem() {
           <SectionIntro
             index="02"
             label="The problem"
-            title="A bank balance does not tell you if the business made money."
-            description="Money comes in and goes out. That movement does not say whether you can hire, which costs are climbing, or whether a quiet month would hurt."
+            title="You already have the records. What you need is an analyst."
+            description="Statements, receipts and spreadsheets sit in folders. They do not say whether the month was profitable, which costs are heavy, or whether a hire would thin the cash. FinClarity reads those files and answers in plain language."
           />
         </Reveal>
         <div className="lg:col-span-7">

@@ -12,8 +12,8 @@ export function Features() {
         <SectionIntro
           index="04"
           label="Platform"
-          title="The books, explained in the language you already use."
-          description="Each part of the product answers a business question. The totals come from a calculation engine. The writing explains them."
+          title="Answers for the decisions that move the business."
+          description="Where the money goes. Which costs look heavy. What the risks are. What a hire or a spend would do to profit."
         />
         <Link
           href={lead.href}
@@ -24,14 +24,17 @@ export function Features() {
             <h3 className="mt-4 text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{lead.title}</h3>
             <p className="mt-4 max-w-md text-[16px] leading-relaxed text-muted-foreground">{lead.body}</p>
             <span className="mt-8 inline-flex items-center gap-2 text-sm font-medium">
-              Open the overview
+              {lead.action}
               <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </span>
           </div>
           <div className="grid content-between gap-8 p-7 sm:p-10 lg:col-span-6">
-            <p className="max-w-sm text-lg leading-snug tracking-[-0.02em]">
-              Estimated profit, cash, revenue and expenses stay in separate boxes so a loan cannot masquerade as a good month.
-            </p>
+            <div>
+              <p className="eyebrow">November sample · Bloom Fashion</p>
+              <p className="mt-3 max-w-sm text-lg leading-snug tracking-[-0.02em]">
+                Marketing is 15% of costs. Cash covers under a month of expenses. Estimated profit is ₦770k, and it is still an estimate.
+              </p>
+            </div>
             <dl className="grid grid-cols-2 gap-px border border-border bg-border">
               {[
                 ["Revenue", "₦2.45m"],

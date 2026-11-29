@@ -26,23 +26,23 @@ export const businessGoals = [
 export const howItWorks = [
   {
     index: "01",
-    title: "Upload records",
-    body: "Bank statements, receipts, invoices and spreadsheets. You bring the files. Nothing is pulled from a bank.",
+    title: "Hand over the files you already keep",
+    body: "Bank statements, receipts, invoices and spreadsheets. You upload them. Nothing is typed in line by line, and nothing is pulled from a bank.",
   },
   {
     index: "02",
-    title: "Review transactions",
-    body: "Lines are extracted and given a suggested category. Duplicates are flagged. Uncertain items wait until you confirm them.",
+    title: "The analyst reads them",
+    body: "It sorts where money went, which costs grew, and which movements are loans, transfers or owner drawings rather than the business itself.",
   },
   {
     index: "03",
-    title: "Understand the numbers",
-    body: "A calculation engine totals revenue, operating expenses, estimated profit and cash separately. The model does not do the arithmetic.",
+    title: "You get the risks in plain language",
+    body: "Heavy costs, thin cash, and a profit figure that is still an estimate. You only step in when a line is uncertain.",
   },
   {
     index: "04",
-    title: "Make better decisions",
-    body: "Plain-language explanations, risks and next steps sit next to the figures they came from.",
+    title: "You decide what to do next",
+    body: "Ask a question, test a hire or a spend, and read a short briefing on how the month could be more profitable.",
   },
 ];
 
@@ -75,52 +75,60 @@ export const problems = [
 
 export const features = [
   {
-    title: "Financial dashboard",
-    body: "Revenue, expenses, estimated profit, cash and margin on one page, with the differences named.",
-    href: "/dashboard",
-    label: "Overview",
-  },
-  {
-    title: "Smart document import",
-    body: "Bring statements, receipts, invoices and spreadsheets, then correct anything the suggestion got wrong.",
-    href: "/dashboard/import",
-    label: "Records",
-  },
-  {
-    title: "AI financial advisor",
-    body: "Ask a practical question and get an answer tied to the sample figures, including what the estimate leaves out.",
+    title: "A virtual financial analyst",
+    body: "Ask where the money went, which costs look heavy, what could hurt next month, and how profit could improve. The answer stays in plain language and cites the figures it used.",
     href: "/dashboard/advisor",
-    label: "Advisor",
+    label: "Analyst",
+    action: "Ask a question",
   },
   {
-    title: "Expense analysis",
-    body: "See the mix of operating costs and open the transactions behind a category.",
+    title: "Upload what you already have",
+    body: "Statements, receipts, invoices and spreadsheets. The analyst works from those files. You confirm a line only when the reading is uncertain.",
     href: "/dashboard/import",
-    label: "Costs",
+    label: "Upload",
+    action: "Upload records",
   },
   {
-    title: "Business decision simulator",
-    body: "Test a hire, more advertising or a change in sales and watch projected profit update from a fixed formula.",
+    title: "Where the money goes",
+    body: "Inventory, salaries, marketing, logistics and the rest, with the share of operating costs each one takes.",
+    href: "/dashboard",
+    label: "Briefing",
+    action: "Open the briefing",
+  },
+  {
+    title: "Heavy costs, called out",
+    body: "A cost that grew, or that takes a large share of the month, is flagged for a look. A flag is a question, not an order to cut.",
+    href: "/dashboard",
+    label: "Risks",
+    action: "See the findings",
+  },
+  {
+    title: "Decisions, before you spend",
+    body: "Test a hire, more advertising or a change in sales. Projected profit updates from the sample, and it is labelled as a scenario.",
     href: "/dashboard/simulator",
-    label: "Simulator",
+    label: "Decisions",
+    action: "Test a decision",
   },
   {
-    title: "Financial reports",
-    body: "Read a sample profit and loss, cash note, expense analysis and monthly review. Export the sample as CSV.",
+    title: "A briefing you can act on",
+    body: "A short monthly read on profit, cash, costs and what to watch. Sample pages can be exported as CSV.",
     href: "/dashboard/reports",
     label: "Reports",
+    action: "Read the briefing",
   },
   {
     title: "Industry-specific context",
     body: "The questions change for a restaurant, a clothing shop, a salon, an agency or a store that ships.",
     href: "/#industries",
     label: "Context",
+    action: "See the industries",
   },
   {
-    title: "Human financial experts",
-    body: "When you want a person, the proposed services and prices are listed. Introductions are not live yet.",
+    title: "A person, when you want one",
+    body: "Proposed services and prices for a human review. Introductions are not live yet.",
     href: "/dashboard/experts",
     label: "Experts",
+    action: "See proposed help",
   },
 ];
 
@@ -184,21 +192,21 @@ export const plans: Plan[] = [
     audience: "A first look at one business",
     features: [
       { name: "Limited uploads", live: true },
-      { name: "Basic dashboard", live: true },
-      { name: "Limited AI questions", live: true },
-      { name: "Basic monthly summary", live: true },
+      { name: "First briefing", live: true },
+      { name: "A few analyst questions", live: true },
+      { name: "Short monthly briefing", live: true },
     ],
   },
   {
     id: "business",
     name: "Business",
     price: 7_500,
-    audience: "Owners running the books every month",
+    audience: "Owners who want a monthly read on the business",
     features: [
       { name: "Higher upload limits", live: true },
-      { name: "AI advisor", live: true },
-      { name: "Expense analysis", live: true },
-      { name: "Monthly reports", live: true },
+      { name: "Analyst", live: true },
+      { name: "Where the money goes", live: true },
+      { name: "Monthly briefing", live: true },
       { name: "Alerts", live: false },
       { name: "Forecasting", live: false },
     ],
@@ -207,10 +215,10 @@ export const plans: Plan[] = [
     id: "pro",
     name: "Pro",
     price: 20_000,
-    audience: "Teams that share the books with an accountant",
+    audience: "Owners planning a hire, a second site, or a quieter season",
     features: [
       { name: "Everything in Business", live: true },
-      { name: "Advanced simulator", live: true },
+      { name: "Decision simulator", live: true },
       { name: "Multiple accounts", live: false },
       { name: "Team and accountant access", live: false },
       { name: "Advanced reports", live: false },
@@ -245,7 +253,12 @@ export const faq = [
   {
     question: "What is FinClarity AI?",
     answer:
-      "FinClarity is a read-only financial intelligence product for small businesses. It turns statements, receipts, invoices and spreadsheets into structured records, plain-language explanations, reports and practical recommendations. It does not move money.",
+      "FinClarity is an AI financial analyst for business owners. You upload the records you already have. It explains where money is going, which costs look heavy, what the risks are, and how profitability could improve. It does not move money, and it is not a place to type a ledger.",
+  },
+  {
+    question: "Do I have to enter transactions or balance the books?",
+    answer:
+      "No. You upload statements, receipts, invoices and spreadsheets the business already produces. FinClarity does the reading. You only confirm a line when the analyst is unsure, so a loan is not treated as a sale.",
   },
   {
     question: "Who is it for?",
@@ -255,7 +268,7 @@ export const faq = [
   {
     question: "Do I need accounting knowledge?",
     answer:
-      "No. The labels stay in plain language. You still confirm anything the product is unsure about. Figures from incomplete records are estimates, not audited statements.",
+      "No. Questions and answers stay in plain language. You confirm anything the analyst is unsure about. Figures from incomplete records are estimates, not audited statements.",
   },
   {
     question: "What documents can I upload?",
@@ -300,7 +313,7 @@ export const faq = [
   {
     question: "Is there a free plan?",
     answer:
-      "A free plan at ₦0 is proposed, with limited uploads, a basic dashboard, limited questions and a basic monthly summary. The prices are a hypothesis. This demo does not take payment.",
+      "A free plan at ₦0 is proposed, with limited uploads, a first briefing, a few analyst questions and a short monthly note. The prices are a hypothesis. This demo does not take payment.",
   },
 ];
 
@@ -347,14 +360,52 @@ export const classificationExamples = [
   },
 ];
 
+export const analystBriefs = [
+  {
+    id: "where",
+    question: "Where is my money going?",
+    answer:
+      "Inventory takes 45% of operating costs. Marketing is next, at 15%. Those two are the places to look before a general cost cut.",
+    evidence: "November sample expenses ₦1.68m",
+  },
+  {
+    id: "waste",
+    question: "Which costs look heavy?",
+    answer:
+      "Marketing is ₦252,000 this month. The analyst flags it so you can check it against the sales it can be tied to. A flag is a question, not an instruction to cut.",
+    evidence: "15% of operating expenses",
+  },
+  {
+    id: "risk",
+    question: "What is the risk right now?",
+    answer:
+      "Estimated profit is ₦770,000, and cash covers under one month of operating costs. A profitable month can still be a thin cash month.",
+    evidence: "Cash ₦1.12m against expenses ₦1.68m",
+  },
+  {
+    id: "profit",
+    question: "How do I improve profit?",
+    answer:
+      "Keep the costs that create sales. Question advertising and logistics first. A hire at ₦150,000 would leave an estimated ₦620,000 if nothing else changed.",
+    evidence: "Margin 31.4%, still an estimate",
+  },
+  {
+    id: "hire",
+    question: "Can I afford another employee?",
+    answer:
+      "On this sample, only if you accept a lower estimated profit and a thinner cash reserve. The salary is not the full cost of a hire.",
+    evidence: "₦770,000 − ₦150,000 = ₦620,000",
+  },
+];
+
 export const pipeline = [
-  "Customer documents",
-  "Document extraction",
-  "Classification and checks",
-  "Structured records",
-  "Calculation engine",
-  "Explanations and risks",
-  "Dashboard and reports",
+  "Files you already have",
+  "The analyst reads them",
+  "Uncertain lines set aside",
+  "Totals from the records",
+  "Where the money went",
+  "Risks and what to do",
+  "A briefing you can use",
 ];
 
 export const expertServices = [
@@ -366,9 +417,9 @@ export const expertServices = [
   },
   {
     id: "books",
-    name: "Bookkeeping assistance",
+    name: "A second read of the records",
     price: 25_000,
-    summary: "Help tidying categories, duplicates and the monthly record so the totals rest on cleaner lines.",
+    summary: "A person checks the lines the analyst was unsure about, so the briefing rests on cleaner source files.",
   },
   {
     id: "plan",
@@ -403,7 +454,7 @@ export const reports = [
   {
     slug: "monthly-review",
     name: "Monthly business review",
-    description: "A short review of Bloom Fashion for November 2026.",
+    description: "The analyst's short read of Bloom Fashion for November 2026: profit, cash, heavy costs, and what to watch.",
     period: "November 2026",
     generated: "Sample prepared in this demo",
   },

@@ -11,9 +11,9 @@ export function ReportsBrowser() {
   return (
     <div className="grid gap-8">
       <PageHeader
-        eyebrow="Reports"
-        title="Sample reports for Bloom Fashion."
-        description="Open a report to read it. CSV export downloads the sample tables in this browser. A server PDF or Excel file is not generated."
+        eyebrow="Briefings"
+        title="Write-ups you can act on."
+        description="The analyst's reads of the Bloom Fashion sample: profit, cash, costs, and the month in plain language. CSV export downloads the sample tables in this browser. A server PDF or Excel file is not generated."
       />
       <DemoNote>Formal financial statements need accounting records beyond a bank statement. These pages are illustrative.</DemoNote>
       <ul className="divide-y divide-border border border-border bg-surface">

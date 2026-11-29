@@ -81,7 +81,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </button>
           <div className="min-w-0">
             <p className="truncate text-sm font-medium">{demo.ready ? demo.profile.name || "Business" : "Loading session"}</p>
-            <p className="truncate text-xs text-muted-foreground">Illustrative records</p>
+            <p className="truncate text-xs text-muted-foreground">Sample briefing</p>
           </div>
           <label className="ml-auto hidden items-center gap-2 text-sm sm:flex">
             <span className="text-muted-foreground">Period</span>

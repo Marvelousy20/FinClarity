@@ -11,9 +11,9 @@ import { Field, controlClass } from "@/components/ui/Field";
 import { formatBytes } from "@/lib/finance/money";
 
 const steps = [
-  { id: 1, label: "Business profile" },
-  { id: 2, label: "Financial setup" },
-  { id: 3, label: "Review" },
+  { id: 1, label: "The business" },
+  { id: 2, label: "Your records" },
+  { id: 3, label: "Your briefing" },
 ] as const;
 
 export function OnboardingFlow() {
@@ -118,15 +118,15 @@ export function OnboardingFlow() {
               continueFromSetup();
             }}
           >
-            <h1 className="text-3xl font-medium tracking-[-0.03em]">How do you want to start?</h1>
+            <h1 className="text-3xl font-medium tracking-[-0.03em]">Share the records you already have.</h1>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Statements, receipts, invoices and spreadsheets are useful because they show sales, costs and cash separately. You can add a file now, use the Bloom Fashion sample, or decide later on the import page.
+              Statements, receipts, invoices and spreadsheets are enough. Add a file, open the Bloom Fashion sample briefing, or come back to this after you look around.
             </p>
             <fieldset className="grid gap-2">
               <legend className="text-sm font-medium">Setup</legend>
               <SetupOption value="upload" current={demo.setupChoice} title="Add a file now" body="The file stays in this browser. It is not uploaded or extracted." onChange={(choice) => demo.setSetup(choice)} />
-              <SetupOption value="sample" current={demo.setupChoice} title="Use the Bloom Fashion sample" body="Open the dashboard with the illustrative November records." onChange={(choice) => demo.setSetup(choice)} />
-              <SetupOption value="skip" current={demo.setupChoice} title="Skip for now" body="You can import records after setup." onChange={(choice) => demo.setSetup(choice)} />
+              <SetupOption value="sample" current={demo.setupChoice} title="Open the Bloom Fashion briefing" body="See a finished sample read for a clothing business in November." onChange={(choice) => demo.setSetup(choice)} />
+              <SetupOption value="skip" current={demo.setupChoice} title="Look around first" body="You can hand the analyst a file later." onChange={(choice) => demo.setSetup(choice)} />
             </fieldset>
             {errors.setup ? (
               <p role="alert" className="text-sm text-danger">
@@ -145,7 +145,7 @@ export function OnboardingFlow() {
 
         {demo.onboardingStep === 3 ? (
           <div className="grid gap-6">
-            <h1 className="text-3xl font-medium tracking-[-0.03em]">Review and finish.</h1>
+            <h1 className="text-3xl font-medium tracking-[-0.03em]">Open your briefing.</h1>
             <dl className="divide-y divide-border border border-border">
               <SummaryRow label="Business" value={demo.profile.name} onEdit={() => demo.setStep(1)} />
               <SummaryRow label="Industry" value={demo.profile.industry} onEdit={() => demo.setStep(1)} />
@@ -178,7 +178,7 @@ export function OnboardingFlow() {
                   router.push("/dashboard");
                 }}
               >
-                Finish and open the dashboard
+                Open the briefing
               </Button>
             </div>
           </div>

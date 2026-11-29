@@ -9,8 +9,8 @@ export function HowItWorks() {
         <SectionIntro
           index="03"
           label="How it works"
-          title="Four steps. No accounting degree."
-          description="Upload what you already have. Confirm what the suggestion is unsure about. Read profit, costs and cash as separate facts."
+          title="Upload the files. Get the briefing."
+          description="Four steps from the records you already keep to a decision you can make this week."
         />
         <ol className="mt-14 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
           {howItWorks.map((step) => (

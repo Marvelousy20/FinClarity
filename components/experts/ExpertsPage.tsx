@@ -21,8 +21,8 @@ export function ExpertsPage() {
     <div className="grid gap-8">
       <PageHeader
         eyebrow="Experts"
-        title="A person, when the records are ready."
-        description="These are proposed services and hypothetical prices. No professional is listed, because none have been verified for this product."
+        title="A person, when the briefing is not enough."
+        description="Proposed services and hypothetical prices for a human review of the same records. No professional is listed, because none have been verified for this product."
       />
       <DemoNote>
         With your permission, organised records could be shared before a consultation. This demo does not share anything. A commission on introductions is not an active arrangement.
