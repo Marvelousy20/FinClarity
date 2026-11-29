@@ -18,14 +18,14 @@ export type NavItem = {
  */
 export const siteConfig = {
   brand: {
-    name: "FinClarity AI",
-    wordmark: "FinClarity",
-    mark: "AI",
+    name: "monivvia",
+    wordmark: "monivvia",
+    mark: "",
     tagline: "Know your numbers. Grow your business.",
     description:
-      "FinClarity is an AI financial analyst for business owners. Upload the records you already have. It shows where the money goes, which costs look heavy, what the risks are, and how profit could improve.",
+      "monivvia is an AI financial analyst for business owners. Upload the records you already have. It shows where the money goes, which costs look heavy, what the risks are, and how profit could improve.",
     statement:
-      "A virtual financial analyst for business owners. Upload existing records. FinClarity explains where the money goes, what looks risky, and how profit could improve. It does not move money.",
+      "A virtual financial analyst for business owners. Upload existing records. monivvia explains where the money goes, what looks risky, and how profit could improve. It does not move money.",
   },
   navbar: {
     transparent: true,
@@ -135,7 +135,7 @@ export const siteConfig = {
     eyebrow: "01  /  Virtual financial analyst",
     title: "Know your numbers. Grow your business.",
     description:
-      "Upload the bank statements, receipts, invoices and spreadsheets you already have. FinClarity reads them, finds where the money goes, flags heavy costs and risks, and explains how profit could improve — in plain language, without an accounting background.",
+      "Upload the bank statements, receipts, invoices and spreadsheets you already have. monivvia reads them, finds where the money goes, flags heavy costs and risks, and explains how profit could improve — in plain language, without an accounting background.",
   },
 };
 

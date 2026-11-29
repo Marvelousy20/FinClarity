@@ -7,7 +7,7 @@ export default function NotFound() {
       <h1 className="mt-3 text-4xl font-medium tracking-[-0.03em]">That page is not in the product.</h1>
       <p className="mt-3 text-sm text-muted-foreground">The link may be old, or the section was removed from this demo.</p>
       <Link href="/" className="link-underline mt-6 text-sm font-medium">
-        Back to FinClarity
+        Back to monivvia
       </Link>
     </main>
   );

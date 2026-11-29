@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "Draft privacy notes for FinClarity. Not a reviewed legal policy.",
+  description: "Draft privacy notes for monivvia. Not a reviewed legal policy.",
 };
 
 export default function PrivacyPage() {

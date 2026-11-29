@@ -117,7 +117,7 @@ export function SettingsPage() {
               const url = URL.createObjectURL(blob);
               const link = document.createElement("a");
               link.href = url;
-              link.download = "finclarity-demo-data.json";
+              link.download = "monivvia-demo-data.json";
               link.click();
               URL.revokeObjectURL(url);
             }}

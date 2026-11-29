@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Terms",
-  description: "Draft terms for the FinClarity prototype. Not a reviewed legal agreement.",
+  description: "Draft terms for the monivvia prototype. Not a reviewed legal agreement.",
 };
 
 export default function TermsPage() {

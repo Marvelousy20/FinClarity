@@ -13,7 +13,7 @@ export const privacySections = [
   {
     heading: "What the product is for",
     paragraphs: [
-      "FinClarity is designed to analyse financial records that a business chooses to provide: bank statements, receipts, invoices and spreadsheets. The intended result is a set of structured transactions, calculated totals and plain-language explanations.",
+      "monivvia is designed to analyse financial records that a business chooses to provide: bank statements, receipts, invoices and spreadsheets. The intended result is a set of structured transactions, calculated totals and plain-language explanations.",
       "The product is not a bank. It is not designed to hold customer funds, move money, lend, invest or execute trades.",
     ],
   },
@@ -34,7 +34,7 @@ export const privacySections = [
     heading: "Nigeria data protection",
     paragraphs: [
       "The Nigeria Data Protection Act and the requirements of the Nigeria Data Protection Commission are relevant considerations for a live service that processes personal and financial records.",
-      "Mentioning them is not a claim that FinClarity has been assessed, registered or found compliant. That work belongs to the business once a legal entity and a real processing setup exist.",
+      "Mentioning them is not a claim that monivvia has been assessed, registered or found compliant. That work belongs to the business once a legal entity and a real processing setup exist.",
     ],
   },
   {
@@ -56,14 +56,14 @@ export const termsSections = [
   {
     heading: "What you can do here",
     paragraphs: [
-      "You can explore a demo of FinClarity: create a browser-only session, walk through business setup, review sample transactions, read sample reports and try a scenario calculator.",
+      "You can explore a demo of monivvia: create a browser-only session, walk through business setup, review sample transactions, read sample reports and try a scenario calculator.",
       "Signing in does not create a secured account. Payment is not collected. Choosing a plan does not start a subscription.",
     ],
   },
   {
     heading: "No money movement",
     paragraphs: [
-      "FinClarity does not transfer, hold, lend, invest or trade funds. Nothing in the interface is an instruction to a bank.",
+      "monivvia does not transfer, hold, lend, invest or trade funds. Nothing in the interface is an instruction to a bank.",
     ],
   },
   {

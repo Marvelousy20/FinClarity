@@ -3,7 +3,7 @@ import { FAQ } from "@/components/sections/FAQ";
 
 export const metadata: Metadata = {
   title: "FAQ",
-  description: "Answers about FinClarity, records, privacy and money movement.",
+  description: "Answers about monivvia, records, privacy and money movement.",
 };
 
 export default function FaqPage() {

@@ -12,7 +12,7 @@ export function Problem() {
             index="02"
             label="The problem"
             title="You already have the records. What you need is an analyst."
-            description="Statements, receipts and spreadsheets sit in folders. They do not say whether the month was profitable, which costs are heavy, or whether a hire would thin the cash. FinClarity reads those files and answers in plain language."
+            description="Statements, receipts and spreadsheets sit in folders. They do not say whether the month was profitable, which costs are heavy, or whether a hire would thin the cash. monivvia reads those files and answers in plain language."
           />
         </Reveal>
         <div className="lg:col-span-7">

@@ -3,7 +3,7 @@ import { Pricing } from "@/components/sections/Pricing";
 
 export const metadata: Metadata = {
   title: "Pricing",
-  description: "Proposed FinClarity plans. Payment is not collected in this demo.",
+  description: "Proposed monivvia plans. Payment is not collected in this demo.",
 };
 
 export default function PricingPage() {

@@ -251,14 +251,14 @@ export const trustPoints = [
 
 export const faq = [
   {
-    question: "What is FinClarity AI?",
+    question: "What is monivvia?",
     answer:
-      "FinClarity is an AI financial analyst for business owners. You upload the records you already have. It explains where money is going, which costs look heavy, what the risks are, and how profitability could improve. It does not move money, and it is not a place to type a ledger.",
+      "monivvia is an AI financial analyst for business owners. You upload the records you already have. It explains where money is going, which costs look heavy, what the risks are, and how profitability could improve. It does not move money, and it is not a place to type a ledger.",
   },
   {
     question: "Do I have to enter transactions or balance the books?",
     answer:
-      "No. You upload statements, receipts, invoices and spreadsheets the business already produces. FinClarity does the reading. You only confirm a line when the analyst is unsure, so a loan is not treated as a sale.",
+      "No. You upload statements, receipts, invoices and spreadsheets the business already produces. monivvia does the reading. You only confirm a line when the analyst is unsure, so a loan is not treated as a sale.",
   },
   {
     question: "Who is it for?",
@@ -276,12 +276,12 @@ export const faq = [
       "Bank statements in PDF, CSV or Excel; receipts in JPG, PNG or PDF; and sales records or invoices in Excel, CSV or PDF. In this demo the file stays in the browser. It is not extracted by a document service.",
   },
   {
-    question: "Does FinClarity connect to my bank?",
+    question: "Does monivvia connect to my bank?",
     answer:
       "No. You upload records yourself. A connection to a bank is not available, and it is not part of this version.",
   },
   {
-    question: "Does FinClarity move or hold my money?",
+    question: "Does monivvia move or hold my money?",
     answer:
       "No. It cannot transfer, hold, lend, invest or place a trade. It only reads the records you provide.",
   },
