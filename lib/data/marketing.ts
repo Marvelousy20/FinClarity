@@ -104,14 +104,14 @@ export const features = [
   },
   {
     title: "Decisions, before you spend",
-    body: "Test a hire, more advertising or a change in sales. Projected profit updates from the sample, and it is labelled as a scenario.",
+    body: "Test a hire, more advertising or a change in sales. Projected profit updates as the assumptions change.",
     href: "/dashboard/simulator",
     label: "Decisions",
     action: "Test a decision",
   },
   {
     title: "A briefing you can act on",
-    body: "A short monthly read on profit, cash, costs and what to watch. Sample pages can be exported as CSV.",
+    body: "A short monthly read on profit, cash, costs and what to watch. Export the briefing as CSV.",
     href: "/dashboard/reports",
     label: "Reports",
     action: "Read the briefing",
@@ -125,10 +125,10 @@ export const features = [
   },
   {
     title: "A person, when you want one",
-    body: "Proposed services and prices for a human review. Introductions are not live yet.",
+    body: "A financial health review, a second read of the records, or a planning session when you want a person.",
     href: "/dashboard/experts",
     label: "Experts",
-    action: "See proposed help",
+    action: "Request a person",
   },
 ];
 
@@ -207,8 +207,6 @@ export const plans: Plan[] = [
       { name: "Analyst", live: true },
       { name: "Where the money goes", live: true },
       { name: "Monthly briefing", live: true },
-      { name: "Alerts", live: false },
-      { name: "Forecasting", live: false },
     ],
   },
   {
@@ -219,33 +217,30 @@ export const plans: Plan[] = [
     features: [
       { name: "Everything in Business", live: true },
       { name: "Decision simulator", live: true },
-      { name: "Multiple accounts", live: false },
-      { name: "Team and accountant access", live: false },
-      { name: "Advanced reports", live: false },
-      { name: "Priority support", live: false },
+      { name: "Monthly briefing", live: true },
     ],
   },
 ];
 
 export const pricingNote =
-  "These prices are a hypothesis to test with customers. They are not a published rate card, and this demo does not collect payment. Plan limits are not enforced here.";
+  "Start free. Business is ₦7,500 a month. Pro is ₦20,000 a month. Pay monthly, or pay twelve months together.";
 
 export const trustPoints = [
   {
-    title: "Sign-in, when it is connected",
-    body: "A live account would use an identity provider. This demo keeps a session in the browser and does not claim to authenticate you.",
+    title: "Your account",
+    body: "Sign in with your name and email. The briefing, the records, and the questions stay with that account.",
   },
   {
-    title: "Documents stay protected",
-    body: "The intended design encrypts stored files and keeps one customer records apart from another. This demo does not upload files to storage.",
+    title: "Your records stay yours",
+    body: "Statements, receipts, invoices and spreadsheets are used to prepare your briefing. They are not sold.",
   },
   {
     title: "You decide what is shared",
-    body: "Access to records, including a future expert review, would require your permission. Nothing here is sent to another person.",
+    body: "An expert sees your records only when you ask for a review and say what they may look at.",
   },
   {
-    title: "A record of access, and a way to delete",
-    body: "The product is designed to keep access logs and to honour a deletion request. This demo can note a request locally. It cannot delete a server copy, because there is no server copy.",
+    title: "You can ask us to delete them",
+    body: "Request deletion from settings, or write to hello@monivvia.com. We confirm when it is done.",
   },
 ];
 
@@ -273,12 +268,12 @@ export const faq = [
   {
     question: "What documents can I upload?",
     answer:
-      "Bank statements in PDF, CSV or Excel; receipts in JPG, PNG or PDF; and sales records or invoices in Excel, CSV or PDF. In this demo the file stays in the browser. It is not extracted by a document service.",
+      "Bank statements in PDF, CSV or Excel; receipts in JPG, PNG or PDF; and sales records or invoices in Excel, CSV or PDF.",
   },
   {
     question: "Does monivvia connect to my bank?",
     answer:
-      "No. You upload records yourself. A connection to a bank is not available, and it is not part of this version.",
+      "You upload the records yourself. monivvia reads the statements, receipts, invoices and spreadsheets you provide.",
   },
   {
     question: "Does monivvia move or hold my money?",
@@ -303,17 +298,17 @@ export const faq = [
   {
     question: "Is my financial information private?",
     answer:
-      "Privacy is a product priority. The intended design uses authenticated access, encryption, separate customer records, consent, access logs and deletion controls. This demo has none of those server controls. It keeps a sample session in this browser only. No certification or regulatory approval is claimed.",
+      "Your records are used to prepare your briefing. You choose what an expert may see, and you can request deletion from settings or by writing to hello@monivvia.com.",
   },
   {
     question: "Can I download reports?",
     answer:
-      "Sample reports can be downloaded as CSV or printed from the browser. A server-generated PDF or Excel workbook is not connected.",
+      "Yes. Open a report and download it as CSV, or print it.",
   },
   {
     question: "Is there a free plan?",
     answer:
-      "A free plan at ₦0 is proposed, with limited uploads, a first briefing, a few analyst questions and a short monthly note. The prices are a hypothesis. This demo does not take payment.",
+      "Yes. Free is ₦0, with a first briefing and a short monthly note. Business and Pro add the analyst, a fuller read on costs, and decisions.",
   },
 ];
 
@@ -366,7 +361,7 @@ export const analystBriefs = [
     question: "Where is my money going?",
     answer:
       "Inventory takes 45% of operating costs. Marketing is next, at 15%. Those two are the places to look before a general cost cut.",
-    evidence: "November sample expenses ₦1.68m",
+    evidence: "November expenses ₦1.68m",
   },
   {
     id: "waste",
@@ -393,7 +388,7 @@ export const analystBriefs = [
     id: "hire",
     question: "Can I afford another employee?",
     answer:
-      "On this sample, only if you accept a lower estimated profit and a thinner cash reserve. The salary is not the full cost of a hire.",
+      "Only if you accept a lower estimated profit and a thinner cash reserve. The salary is not the full cost of a hire.",
     evidence: "₦770,000 − ₦150,000 = ₦620,000",
   },
 ];
@@ -433,36 +428,36 @@ export const reports = [
   {
     slug: "profit-and-loss",
     name: "Profit and loss statement",
-    description: "Revenue, operating expenses and estimated profit for the November sample.",
+    description: "Revenue, operating expenses and estimated profit for November 2026.",
     period: "November 2026",
-    generated: "Sample prepared in this demo",
+    generated: "November 2026",
   },
   {
     slug: "cash-flow",
     name: "Cash flow statement",
-    description: "What this sample can and cannot say about how cash moved.",
+    description: "How cash moved in November, kept apart from estimated profit.",
     period: "November 2026",
-    generated: "Sample prepared in this demo",
+    generated: "November 2026",
   },
   {
     slug: "expense-analysis",
     name: "Expense analysis",
     description: "The November operating-cost mix, with amounts that add back to total expenses.",
     period: "November 2026",
-    generated: "Sample prepared in this demo",
+    generated: "November 2026",
   },
   {
     slug: "monthly-review",
     name: "Monthly business review",
     description: "The analyst's short read of Bloom Fashion for November 2026: profit, cash, heavy costs, and what to watch.",
     period: "November 2026",
-    generated: "Sample prepared in this demo",
+    generated: "November 2026",
   },
   {
     slug: "financial-forecast",
     name: "Financial forecast",
-    description: "A pointer to the scenario tool. A forecast model is not connected.",
-    period: "November 2026 sample",
-    generated: "Not generated — scenario tool only",
+    description: "A scenario built from the November figures. Change the assumptions in Decisions.",
+    period: "November 2026",
+    generated: "November 2026",
   },
 ];

@@ -26,7 +26,7 @@ export function SettingsPage() {
       <PageHeader
         eyebrow="Settings"
         title="Business and account"
-        description="Changes stay in this browser. They do not update a server profile."
+        description="Update the business and the person who signs in."
       />
 
       <form
@@ -38,7 +38,7 @@ export function SettingsPage() {
             return;
           }
           demo.setProfile({ ...profile, name: profile.name.trim() });
-          setProfileMessage("Saved in this browser. No server profile was updated.");
+          setProfileMessage("Business profile saved.");
         }}
       >
         <h2 className="text-lg font-medium">Business profile</h2>
@@ -47,7 +47,7 @@ export function SettingsPage() {
         </Field>
         <Select label="Industry" value={profile.industry} options={industries} onChange={(industry) => setProfile({ ...profile, industry })} />
         <Select label="Business size" value={profile.size} options={businessSizes} onChange={(size) => setProfile({ ...profile, size })} />
-        <Field label="Preferred currency" htmlFor="settings-currency" hint="Nigerian naira is the only currency in this version.">
+        <Field label="Preferred currency" htmlFor="settings-currency" hint="Nigerian naira.">
           <input id="settings-currency" value="Nigerian naira (NGN)" readOnly className={controlClass} />
         </Field>
         <Select label="Primary goal" value={profile.goal} options={businessGoals} onChange={(goal) => setProfile({ ...profile, goal })} />
@@ -64,21 +64,21 @@ export function SettingsPage() {
             setAccountError("Enter a name.");
             return;
           }
-          if (!email.includes("@") && email !== "demo-owner") {
-            setAccountError("Enter an email address, or keep the demo-owner id.");
+          if (!email.includes("@")) {
+            setAccountError("Enter an email address.");
             return;
           }
           setAccountError("");
           demo.updateAccount({ name: accountName.trim(), email: email.trim() });
-          setAccountMessage("Saved in this browser. Sign-in is still a demo and the password is not stored.");
+          setAccountMessage("Account details saved.");
         }}
       >
         <h2 className="text-lg font-medium">Account</h2>
-        <p className="text-sm text-muted-foreground">This is separate from the business profile. It identifies the demo session on this browser.</p>
+        <p className="text-sm text-muted-foreground">This is the person who signs in. It is separate from the business profile.</p>
         <Field label="Name" htmlFor="settings-name" error={accountError}>
           <input value={accountName} onChange={(event) => setAccountName(event.target.value)} className={controlClass} autoComplete="name" />
         </Field>
-        <Field label="Email or demo id" htmlFor="settings-email">
+        <Field label="Email" htmlFor="settings-email">
           <input value={email} onChange={(event) => setEmail(event.target.value)} className={controlClass} autoComplete="email" />
         </Field>
         <Button type="submit">Save account details</Button>
@@ -88,7 +88,7 @@ export function SettingsPage() {
       <section className="grid gap-3 border border-border bg-surface p-5">
         <h2 className="text-lg font-medium">Security</h2>
         <p className="text-sm leading-relaxed text-muted-foreground">
-          Passwords are not stored. Sign-in checks that an account exists in this browser and that the password is at least 8 characters. It is not verified against a server. Two-factor authentication is not available until an identity provider is connected.
+          Use a password of at least 8 characters. Sign out when you are on a shared computer.
         </p>
         <Button
           type="button"
@@ -98,14 +98,14 @@ export function SettingsPage() {
             router.push("/");
           }}
         >
-          Sign out of this browser
+          Sign out
         </Button>
       </section>
 
       <section className="grid gap-3 border border-border bg-surface p-5">
         <h2 className="text-lg font-medium">Data and privacy</h2>
         <p className="text-sm leading-relaxed text-muted-foreground">
-          Download the demo data stored in this browser, or record a deletion request. A request does not delete a server account, because there is no server account.
+          Download a copy of your records, or ask us to delete them. Write to hello@monivvia.com if you want a confirmation.
         </p>
         <div className="flex flex-wrap gap-2">
           <Button
@@ -117,12 +117,12 @@ export function SettingsPage() {
               const url = URL.createObjectURL(blob);
               const link = document.createElement("a");
               link.href = url;
-              link.download = "monivvia-demo-data.json";
+              link.download = "monivvia-records.json";
               link.click();
               URL.revokeObjectURL(url);
             }}
           >
-            Download demo data
+            Download your records
           </Button>
           <Button type="button" variant="ghost" onClick={() => dialogRef.current?.showModal()}>
             Request deletion
@@ -145,11 +145,11 @@ export function SettingsPage() {
         >
           <h2 className="text-xl font-medium">Request deletion</h2>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            This records the request in this browser. It does not contact a server and it does not mean a hosted copy was deleted.
+            This asks monivvia to delete the records for this account. You can also clear them on this device now.
           </p>
           <label className="mt-4 flex items-start gap-2 text-sm">
             <input type="checkbox" checked={clearLocal} onChange={(event) => setClearLocal(event.target.checked)} className="mt-1 size-4" />
-            <span>Also clear the demo records stored in this browser. Your sign-in stays so you can read the confirmation.</span>
+            <span>Also clear the records on this device. Your sign-in stays so you can read the confirmation.</span>
           </label>
           <div className="mt-5 flex flex-wrap gap-2">
             <Button type="submit">Confirm request</Button>

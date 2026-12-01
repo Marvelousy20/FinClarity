@@ -6,7 +6,6 @@ import { formatMoney } from "@/lib/finance/money";
 import { Container } from "@/components/ui/Container";
 import { SectionIntro } from "@/components/ui/SectionIntro";
 import { Button } from "@/components/ui/Button";
-import { Badge } from "@/components/ui/Badge";
 
 export function Pricing({ detailed = false }: { detailed?: boolean }) {
   const [annual, setAnnual] = useState(false);
@@ -17,8 +16,8 @@ export function Pricing({ detailed = false }: { detailed?: boolean }) {
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionIntro
             index="08"
-            label="Pricing hypothesis"
-            title="A proposed price for a monthly analyst."
+            label="Pricing"
+            title="Start free. Grow into a monthly analyst."
             description={pricingNote}
           />
           <div className="flex w-fit border border-border" role="group" aria-label="Billing period">
@@ -42,7 +41,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean }) {
         </div>
         {annual ? (
           <p className="mt-6 max-w-2xl text-sm text-muted-foreground">
-            Annual billing is not a separate offer. The figure is twelve times the proposed monthly price, with no discount invented.
+            Twelve months at the monthly price.
           </p>
         ) : null}
         <div className="mt-12 grid gap-px border border-border bg-border lg:grid-cols-3">
@@ -58,11 +57,6 @@ export function Pricing({ detailed = false }: { detailed?: boolean }) {
                   {plan.features.map((feature) => (
                     <li key={feature.name} className="flex items-start justify-between gap-3 text-sm">
                       <span>{feature.name}</span>
-                      {feature.live ? (
-                        <Badge tone="outline">In demo</Badge>
-                      ) : (
-                        <Badge tone="caution">Proposed</Badge>
-                      )}
                     </li>
                   ))}
                 </ul>
@@ -76,7 +70,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean }) {
         {detailed ? (
           <div className="mt-10 overflow-x-auto">
             <table className="w-full min-w-[640px] border-collapse text-left text-sm">
-              <caption className="sr-only">Proposed plan comparison</caption>
+              <caption className="sr-only">Plan comparison</caption>
               <thead>
                 <tr className="border-b border-border">
                   <th scope="col" className="py-3 pr-4 font-medium">Feature</th>
@@ -106,7 +100,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean }) {
         ) : (
           <p className="mt-8 text-sm">
             <a href="/pricing" className="link-underline">
-              Compare the proposed plans
+              Compare the plans
             </a>
           </p>
         )}
@@ -122,7 +116,7 @@ function comparisonRows() {
     values: plans.map((plan) => {
       const feature = plan.features.find((item) => item.name === name);
       if (!feature) return "—";
-      return feature.live ? "Included in the demo" : "Proposed, not active";
+      return feature.live ? "Included" : "—";
     }),
   }));
 }

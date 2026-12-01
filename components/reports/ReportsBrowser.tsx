@@ -13,9 +13,9 @@ export function ReportsBrowser() {
       <PageHeader
         eyebrow="Briefings"
         title="Write-ups you can act on."
-        description="The analyst's reads of the Bloom Fashion sample: profit, cash, costs, and the month in plain language. CSV export downloads the sample tables in this browser. A server PDF or Excel file is not generated."
+        description="Bloom Fashion in November: profit, cash, costs, and the month in plain language. Download CSV or print."
       />
-      <DemoNote>Formal financial statements need accounting records beyond a bank statement. These pages are illustrative.</DemoNote>
+      <DemoNote>These briefings explain the month. A formal financial statement still needs a full set of accounting records.</DemoNote>
       <ul className="divide-y divide-border border border-border bg-surface">
         {reports.map((report) => (
           <li key={report.slug} className="grid gap-4 px-5 py-5 lg:grid-cols-[1fr_auto] lg:items-center">
@@ -38,9 +38,9 @@ export function ReportsBrowser() {
         ))}
       </ul>
       <p className="text-sm text-muted-foreground">
-        Forecast export is a note that no forecast model is connected, plus the sample simulator scenario.{" "}
+        The forecast uses the decision tool.{" "}
         <Link href="/dashboard/simulator" className="link-underline">
-          Open the simulator
+          Open decisions
         </Link>
       </p>
     </div>

@@ -62,6 +62,7 @@ export const siteConfig = {
   primaryCta: { label: "Start free analysis", href: "/signup" },
   secondaryCta: { label: "See how it works", href: "/#how-it-works" },
   signIn: { label: "Sign in", href: "/login" },
+  contact: { email: "hello@monivvia.com", href: "mailto:hello@monivvia.com" },
   navigation: [
     {
       label: "Product",
@@ -99,8 +100,14 @@ export const siteConfig = {
           href: "/faq",
           description: "Records, privacy, accuracy, money",
         },
+        {
+          label: "Contact",
+          href: "/contact",
+          description: "hello@monivvia.com",
+        },
       ],
     },
+    { label: "Contact", href: "/contact" },
   ] satisfies NavItem[],
   footer: {
     columns: [
@@ -117,6 +124,7 @@ export const siteConfig = {
         title: "Company",
         links: [
           { label: "About", href: "/about" },
+          { label: "Contact", href: "/contact" },
           { label: "Privacy", href: "/privacy" },
           { label: "Terms", href: "/terms" },
         ],

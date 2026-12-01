@@ -2,7 +2,7 @@ import type { ExpenseSlice, MonthPoint, Transaction } from "@/lib/types";
 
 export const SAMPLE_BUSINESS = "Bloom Fashion";
 export const SAMPLE_DISCLAIMER =
-  "Illustrative Bloom Fashion figures for this demo. They are not live records, a bank balance from a connected account, or an audited statement.";
+  "Bloom Fashion, November 2026. Estimated profit is kept apart from cash, and it is not an audited statement.";
 
 export const monthlySeries: MonthPoint[] = [
   { id: "2026-06", short: "Jun", label: "June 2026", revenue: 1_820_000, expenses: 1_410_000, cash: 640_000 },
@@ -59,7 +59,7 @@ export const sampleDocuments = [
     id: "doc-statement",
     name: "GTBank statement — November 2026.pdf",
     kind: "Bank statement",
-    detail: "142 transactions in the sample extract",
+    detail: "142 transactions",
   },
   {
     id: "doc-sales",
@@ -293,22 +293,22 @@ export const insights = [
   {
     id: "ads",
     title: "Review advertising efficiency",
-    body: "Marketing is 15% of November sample operating expenses, about ₦252,000. Compare that spend with the sales it can be tied to before increasing it.",
+    body: "Marketing is 15% of November operating expenses, about ₦252,000. Compare that spend with the sales it can be tied to before increasing it.",
     href: "/dashboard/import?category=Marketing",
     source: "November expense mix",
   },
   {
     id: "reserve",
     title: "Build a cash reserve",
-    body: "Sample cash of ₦1,120,000 covers under one month of sample operating expenses (₦1,680,000). Cash on hand is not the same thing as profit.",
+    body: "Cash of ₦1,120,000 covers under one month of operating expenses (₦1,680,000). Cash on hand is not the same thing as profit.",
     href: "/dashboard",
     source: "November cash balance and operating expenses",
   },
   {
     id: "logistics",
     title: "Check the logistics increase",
-    body: "The sample scenario shows logistics higher by ₦80,000. Open those lines and confirm they are deliveries, not transfers between accounts.",
+    body: "Logistics is higher by ₦80,000. Open those lines and confirm they are deliveries, not transfers between accounts.",
     href: "/dashboard/import?category=Logistics",
-    source: "Sample scenario note, not a live bank feed",
+    source: "November logistics",
   },
 ];

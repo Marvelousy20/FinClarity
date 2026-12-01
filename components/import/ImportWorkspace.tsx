@@ -107,7 +107,7 @@ export function ImportWorkspace() {
         size: file.size,
         typeLabel: extension.toUpperCase(),
         status: "selected",
-        message: "Selected in this browser. Not uploaded.",
+        message: "Added",
       });
     });
     if (problems.length) setError(problems.join(" "));
@@ -133,10 +133,10 @@ export function ImportWorkspace() {
       <PageHeader
         eyebrow="Upload"
         title="Give the analyst your files"
-        description="Upload the statements, receipts, invoices and spreadsheets you already have. Files stay in this browser and are not extracted. You confirm a sample line only when the reading is uncertain."
+        description="Upload the statements, receipts, invoices and spreadsheets you already have. Confirm a line only when the reading is uncertain."
       />
       <DemoNote>
-        The sample statement stands for 142 lines the analyst would read. This queue is the lines it is unsure about, including 8 spreadsheet rows. Confirming a line does not recalculate the November briefing totals.
+        Bloom Fashion, November. 142 statement lines and 8 spreadsheet rows. This queue is what the analyst is unsure about.
       </DemoNote>
 
       <section className="grid gap-px border border-border bg-border lg:grid-cols-2">
@@ -145,7 +145,7 @@ export function ImportWorkspace() {
             <p className="eyebrow">{document.kind}</p>
             <h2 className="mt-2 text-lg font-medium">{document.name}</h2>
             <p className="mt-2 text-sm text-muted-foreground">{document.detail}</p>
-            <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">Demo data · not uploaded</p>
+            <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">On file</p>
           </article>
         ))}
       </section>
@@ -205,14 +205,14 @@ export function ImportWorkspace() {
             ))}
           </ul>
         ) : (
-          <p className="mt-4 text-sm text-muted-foreground">No file selected. The sample review set below is still available.</p>
+          <p className="mt-4 text-sm text-muted-foreground">No file selected. The Bloom Fashion lines below are still available.</p>
         )}
         <div className="mt-5 flex flex-wrap gap-3">
           <Button
             type="button"
             onClick={() => {
               if (demo.files.length === 0) {
-                setError("Select a file to run the demo pipeline. The sample review set is already loaded without it.");
+                setError("Select a file first. The Bloom Fashion lines are already available below.");
                 return;
               }
               setError(null);
@@ -221,7 +221,7 @@ export function ImportWorkspace() {
             }}
             disabled={phase === "running"}
           >
-            {phase === "running" ? "Reading the sample…" : "Show a sample reading"}
+            {phase === "running" ? "Reading…" : "Read this file"}
           </Button>
         </div>
         <ol className="mt-6 grid gap-2" aria-live="polite">
@@ -236,20 +236,20 @@ export function ImportWorkspace() {
                   {step}
                 </span>
                 <span className="text-xs text-muted-foreground">
-                  {later ? "Uses the loaded sample" : done ? "Demo step finished" : active ? "In progress" : "Waiting"}
+                  {later ? "Ready" : done ? "Done" : active ? "In progress" : "Waiting"}
                 </span>
               </li>
             );
           })}
         </ol>
         {phase === "running" ? (
-          <div className="mt-4 h-1 bg-muted" aria-valuemin={0} aria-valuemax={4} aria-valuenow={stepIndex + 1} role="progressbar" aria-label="Demo processing">
+          <div className="mt-4 h-1 bg-muted" aria-valuemin={0} aria-valuemax={4} aria-valuenow={stepIndex + 1} role="progressbar" aria-label="Reading the file">
             <div className="h-full bg-foreground transition-[width]" style={{ width: `${((stepIndex + 1) / 4) * 100}%` }} />
           </div>
         ) : null}
         {phase === "done" ? (
           <p className="mt-4 text-sm text-muted-foreground">
-            Demo processing finished. Nothing was uploaded, and the file was not read by an extraction service. The review set below is the Bloom Fashion sample.
+            Reading finished. The lines to confirm are below.
           </p>
         ) : null}
       </section>

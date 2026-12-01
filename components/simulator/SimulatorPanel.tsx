@@ -40,10 +40,10 @@ export function SimulatorPanel() {
       <PageHeader
         eyebrow="Decisions"
         title="See what a decision would do to profit."
-        description="Try a hire, more advertising, or a change in sales. Projected profit updates from the November sample. This is a scenario, not a forecast and not a guarantee."
+        description="Try a hire, more advertising, or a change in sales. Projected profit updates immediately. A scenario is not a guarantee."
       />
       <DemoNote>
-        Existing operating costs stay constant. Revenue grows by the rate you set, then the extra costs are deducted. The sample defaults produce a projected profit of ₦815,000.
+        Existing operating costs stay constant. Revenue grows by the rate you set, then the extra costs are deducted. The starting assumptions produce a projected profit of ₦815,000.
       </DemoNote>
 
       <div className="grid gap-px border border-border bg-border lg:grid-cols-12">
@@ -85,7 +85,7 @@ export function SimulatorPanel() {
               setOther(String(SAMPLE_SIMULATOR.otherAdditionalCosts));
             }}
           >
-            Reset to the sample
+            Reset
           </Button>
         </form>
         <div className="flex flex-col justify-between bg-background p-5 sm:p-8 lg:col-span-7">
@@ -111,7 +111,7 @@ export function SimulatorPanel() {
       <section className="border border-border bg-surface p-5 sm:p-6">
         <h2 className="text-lg font-medium">Assumptions and limits</h2>
         <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
-          <li>Current revenue is ₦2,450,000 and current estimated profit is ₦770,000, from the November sample.</li>
+          <li>Current revenue is ₦2,450,000 and current estimated profit is ₦770,000, from November.</li>
           <li>Costs already in that profit figure stay the same. Only the extra amounts you enter are deducted.</li>
           <li>A real forecast should also consider variable costs, taxes, seasonality and uncertainty.</li>
           <li>Nothing here is a promise of future performance, and no money moves.</li>

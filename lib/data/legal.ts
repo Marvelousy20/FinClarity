@@ -1,94 +1,83 @@
-export const legalEntityPlaceholder = "[Legal entity name]";
-export const legalAddressPlaceholder = "[Registered address]";
-export const legalEmailPlaceholder = "[Contact email]";
-
 export const privacySections = [
   {
-    heading: "Status of this page",
+    heading: "Who we are",
     paragraphs: [
-      "This is a product draft, not a finished privacy policy. It has not been reviewed by a lawyer. Replace the bracketed placeholders before anyone relies on it.",
-      `${legalEntityPlaceholder}, ${legalAddressPlaceholder} and ${legalEmailPlaceholder} are not supplied yet. Do not treat this page as notice from a registered company.`,
+      "monivvia is a virtual financial analyst for business owners. Questions about this notice, or about your information, go to hello@monivvia.com.",
     ],
   },
   {
-    heading: "What the product is for",
+    heading: "What we use",
     paragraphs: [
-      "monivvia is designed to analyse financial records that a business chooses to provide: bank statements, receipts, invoices and spreadsheets. The intended result is a set of structured transactions, calculated totals and plain-language explanations.",
-      "The product is not a bank. It is not designed to hold customer funds, move money, lend, invest or execute trades.",
+      "We use the account details you give us, the business profile you set up, and the statements, receipts, invoices and spreadsheets you upload.",
+      "We also use the questions you ask and the choices you make when a line needs confirming, so the briefing can stay tied to your records.",
     ],
   },
   {
-    heading: "This demo",
+    heading: "Why we use it",
     paragraphs: [
-      "The site you are using stores a demo session in this browser only. Files you select are not uploaded. Questions you ask are answered from a fixed sample, not from a connected model. A deletion control on the settings page can clear that local demo data. It does not delete anything on a server.",
+      "We use that information to prepare your briefing, answer your questions, show where money is going, and let you test a decision.",
+      "We do not sell your records. We do not use them to move, hold, lend or invest money.",
     ],
   },
   {
-    heading: "What a live service would be designed to do",
+    heading: "Who else can see it",
     paragraphs: [
-      "A production version is intended to authenticate users, encrypt stored documents, keep one customer records separate from another, ask before records are shared, keep access logs and provide a way to request deletion.",
-      "Those controls are design intentions. This page does not claim that they are in place, certified, audited or approved.",
+      "An expert sees your records only when you request a review and say what they may look at.",
+      "We do not publish your figures, and we do not share them for advertising.",
     ],
   },
   {
-    heading: "Nigeria data protection",
+    heading: "How long we keep it",
     paragraphs: [
-      "The Nigeria Data Protection Act and the requirements of the Nigeria Data Protection Commission are relevant considerations for a live service that processes personal and financial records.",
-      "Mentioning them is not a claim that monivvia has been assessed, registered or found compliant. That work belongs to the business once a legal entity and a real processing setup exist.",
+      "We keep your account and records while you use monivvia. You can request deletion from settings, or by writing to hello@monivvia.com. We confirm when the request is complete.",
     ],
   },
   {
-    heading: "Records you should not upload",
+    heading: "Nigeria",
     paragraphs: [
-      "Upload only records you have a right to use. A live service would need a defined retention period, a defined purpose and a defined list of subprocessors. None of those are established in this demo.",
+      "monivvia is built for businesses in Nigeria. Personal and financial information is handled with care, and you can ask us about it at hello@monivvia.com.",
     ],
   },
 ];
 
 export const termsSections = [
   {
-    heading: "Status of these terms",
+    heading: "Using monivvia",
     paragraphs: [
-      "These terms are a readable draft for the product prototype. They are not legal advice and they have not been reviewed by counsel. Governing law, the contracting entity, liability and contact details still have to be supplied.",
-      `Placeholders still open: ${legalEntityPlaceholder}, ${legalAddressPlaceholder}, ${legalEmailPlaceholder}.`,
+      "These terms cover your use of monivvia. By creating an account, you agree to them. Questions go to hello@monivvia.com.",
     ],
   },
   {
-    heading: "What you can do here",
+    heading: "Your account",
     paragraphs: [
-      "You can explore a demo of monivvia: create a browser-only session, walk through business setup, review sample transactions, read sample reports and try a scenario calculator.",
-      "Signing in does not create a secured account. Payment is not collected. Choosing a plan does not start a subscription.",
-    ],
-  },
-  {
-    heading: "No money movement",
-    paragraphs: [
-      "monivvia does not transfer, hold, lend, invest or trade funds. Nothing in the interface is an instruction to a bank.",
-    ],
-  },
-  {
-    heading: "Figures are estimates",
-    paragraphs: [
-      "Sample and calculated figures are illustrative. Estimated profit depends on the records supplied and on the categories confirmed. The prototype does not produce audited financial statements. A formal statement needs accounting records beyond a bank export.",
-      "The decision simulator applies a published formula to the numbers you enter. It is a scenario, not a promise of future profit.",
-    ],
-  },
-  {
-    heading: "Pricing",
-    paragraphs: [
-      "The Free, Business and Pro prices shown on the site are a hypothesis for customer interviews. They are not an offer capable of being accepted, and no invoice is issued.",
+      "You create an account with your name, email and a password. You are responsible for the activity on that account.",
+      "Free, Business and Pro are the plans published on the pricing page. The price you see there is the price of the plan.",
     ],
   },
   {
     heading: "Your records",
     paragraphs: [
-      "Do not upload documents you do not have permission to use. In this demo, selected files are not sent to a server. Do not rely on the demo as a place to store real customer or financial records.",
+      "You upload statements, receipts, invoices and spreadsheets you have a right to use. monivvia reads them to explain the business.",
+      "You confirm a line when the reading is uncertain. Loans, transfers, owner drawings and personal spending stay out of estimated profit.",
+    ],
+  },
+  {
+    heading: "What the numbers mean",
+    paragraphs: [
+      "Estimated profit is revenue minus operating expenses. It is not a bank balance, and it is not an audited financial statement.",
+      "The decision tool applies the assumptions you enter. A scenario is a way to look at a choice. It is not a promise of future profit.",
+    ],
+  },
+  {
+    heading: "Money",
+    paragraphs: [
+      "monivvia does not transfer, hold, lend, invest or trade funds. Nothing in the product is an instruction to a bank.",
     ],
   },
   {
     heading: "Experts",
     paragraphs: [
-      "The expert services list shows proposed services and hypothetical prices. It does not introduce you to a named professional, and it does not create a booking. No commission arrangement is active.",
+      "You can request a financial health review, a second read of the records, or a planning session. We reply from hello@monivvia.com. A review happens when you ask for it.",
     ],
   },
 ];

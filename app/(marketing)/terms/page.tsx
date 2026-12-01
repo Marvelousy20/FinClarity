@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Terms",
-  description: "Draft terms for the monivvia prototype. Not a reviewed legal agreement.",
+  description: "The terms for using monivvia.",
 };
 
 export default function TermsPage() {
@@ -13,8 +13,8 @@ export default function TermsPage() {
       <Container width="narrow">
         <p className="eyebrow">Terms</p>
         <h1 className="mt-4 text-4xl font-medium tracking-[-0.03em]">Terms of use</h1>
-        <p className="mt-4 border border-border bg-surface px-4 py-3 text-sm leading-relaxed text-muted-foreground">
-          Draft for the product prototype. Not legal advice. Not reviewed by counsel. Placeholders still have to be replaced.
+        <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
+          The agreement for your account, your records, and the briefings monivvia prepares. Questions go to hello@monivvia.com.
         </p>
         <div className="mt-10 grid gap-8">
           {termsSections.map((section) => (

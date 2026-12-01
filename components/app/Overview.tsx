@@ -103,7 +103,7 @@ export function Overview() {
       <section aria-label="What the analyst would say" className="grid gap-4 lg:grid-cols-3">
         {insights.map((insight) => (
           <Card key={insight.id} className="flex flex-col p-5">
-            <p className="eyebrow">Analyst · sample</p>
+            <p className="eyebrow">Analyst</p>
             <h2 className="mt-3 text-lg font-medium tracking-[-0.02em]">{insight.title}</h2>
             <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{insight.body}</p>
             <p className="mt-4 text-xs text-muted-foreground">Source: {insight.source}</p>
@@ -141,7 +141,7 @@ export function Overview() {
             </div>
           ) : (
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-              The category split is part of the November sample only. Switch the period back to November 2026 to see it. Totals above still follow the selected month.
+              The category split is shown for November 2026. Switch the period back to see it. Totals above follow the selected month.
             </p>
           )}
         </Card>
@@ -150,7 +150,7 @@ export function Overview() {
       <section className="grid gap-px border border-border bg-border lg:grid-cols-3">
         <Card className="p-5">
           <h2 className="text-lg font-medium">Outstanding invoices</h2>
-          <p className="mt-1 text-sm text-muted-foreground">Illustrative. Not collected from an invoicing tool.</p>
+          <p className="mt-1 text-sm text-muted-foreground">Invoices still open.</p>
           <ul className="mt-4 divide-y divide-border">
             {outstandingInvoices.map((invoice) => (
               <li key={invoice.id} className="flex items-baseline justify-between gap-3 py-3 text-sm">
@@ -165,7 +165,7 @@ export function Overview() {
         </Card>
         <Card className="p-5">
           <h2 className="text-lg font-medium">Recurring costs</h2>
-          <p className="mt-1 text-sm text-muted-foreground">Illustrative monthly commitments inside the sample.</p>
+          <p className="mt-1 text-sm text-muted-foreground">Monthly commitments.</p>
           <ul className="mt-4 divide-y divide-border">
             {recurringCosts.map((cost) => (
               <li key={cost.id} className="flex items-baseline justify-between gap-3 py-3 text-sm">
@@ -188,18 +188,18 @@ export function Overview() {
             <div>
               <dt className="text-muted-foreground">Cash against one month of operating expenses</dt>
               <dd className="mt-1 leading-relaxed">
-                About {coverage.toFixed(1)} months. Sample cash {formatMoney(month.cash)} versus expenses {formatMoney(month.expenses)}.
+                About {coverage.toFixed(1)} months. Cash {formatMoney(month.cash)} against expenses {formatMoney(month.expenses)}.
               </dd>
             </div>
             <div>
               <dt className="text-muted-foreground">Lines still open</dt>
               <dd className="mt-1">
-                The analyst is waiting on {needsReview} of {demo.transactions.length} sample lines. {confirmed} are already confirmed or marked personal.
+                The analyst is waiting on {needsReview} of {demo.transactions.length} lines. {confirmed} are already confirmed or marked personal.
               </dd>
             </div>
             <div>
               <dt className="text-muted-foreground">Profit versus previous month</dt>
-              <dd className="mt-1">{previous ? formatSigned(profit - profitOf(previous)) : "No earlier month in the sample."}</dd>
+              <dd className="mt-1">{previous ? formatSigned(profit - profitOf(previous)) : "No earlier month in the records."}</dd>
             </div>
           </dl>
         </Card>

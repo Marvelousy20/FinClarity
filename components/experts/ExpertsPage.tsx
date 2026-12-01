@@ -5,7 +5,6 @@ import { expertServices } from "@/lib/data/marketing";
 import { useDemo } from "@/lib/demo/store";
 import { formatMoney } from "@/lib/finance/money";
 import { PageHeader } from "@/components/app/PageHeader";
-import { DemoNote } from "@/components/ui/DemoNote";
 import { Button } from "@/components/ui/Button";
 import { Field, controlClass } from "@/components/ui/Field";
 
@@ -22,11 +21,8 @@ export function ExpertsPage() {
       <PageHeader
         eyebrow="Experts"
         title="A person, when the briefing is not enough."
-        description="Proposed services and hypothetical prices for a human review of the same records. No professional is listed, because none have been verified for this product."
+        description="Request a financial health review, a second read of the records, or a planning session. We reply from hello@monivvia.com."
       />
-      <DemoNote>
-        With your permission, organised records could be shared before a consultation. This demo does not share anything. A commission on introductions is not an active arrangement.
-      </DemoNote>
 
       <ul className="divide-y divide-border border border-border bg-surface">
         {expertServices.map((item) => (
@@ -60,10 +56,13 @@ export function ExpertsPage() {
         onSubmit={(event) => {
           event.preventDefault();
           if (!name.trim()) {
-            setError("Enter your name so the note is identifiable in this browser.");
+            setError("Enter your name.");
             return;
           }
           setError("");
+          const subject = encodeURIComponent(`Expert enquiry: ${service}`);
+          const body = encodeURIComponent(`Name: ${name.trim()}\nService: ${service}\n\n${note.trim()}`);
+          window.location.href = `mailto:hello@monivvia.com?subject=${subject}&body=${body}`;
           demo.addEnquiry({ name: name.trim(), service, note: note.trim() });
           setSavedId(service);
           setNote("");
@@ -71,7 +70,7 @@ export function ExpertsPage() {
       >
         <h2 className="text-lg font-medium">Enquiry</h2>
         <p className="text-sm text-muted-foreground">
-          Coming soon. Submitting saves the note in this browser only. No expert is contacted and no booking is made.
+          Tell us what you want covered. Send opens a message to hello@monivvia.com.
         </p>
         <Field label="Your name" htmlFor="expert-name" error={error}>
           <input value={name} onChange={(event) => setName(event.target.value)} className={controlClass} autoComplete="name" />
@@ -91,7 +90,7 @@ export function ExpertsPage() {
         <Button type="submit">Save enquiry locally</Button>
         {savedId ? (
           <p role="status" className="text-sm text-foreground">
-            Saved in this browser for {savedId}. Nothing was sent.
+            Your email app is opening a message about {savedId}.
           </p>
         ) : null}
         {demo.enquiries.length > 0 ? (

@@ -102,7 +102,7 @@ export function OnboardingFlow() {
             </Field>
             <ChoiceField label="Industry" htmlFor="ob-industry" value={demo.profile.industry} error={errors.industry} options={industries} onChange={(industry) => update({ industry })} />
             <ChoiceField label="Business size" htmlFor="ob-size" value={demo.profile.size} error={errors.size} options={businessSizes} onChange={(size) => update({ size })} />
-            <Field label="Currency" htmlFor="ob-currency" hint="Nigerian naira is the only currency in this version.">
+            <Field label="Currency" htmlFor="ob-currency" hint="Nigerian naira.">
               <input value="Nigerian naira (NGN)" readOnly className={controlClass} />
             </Field>
             <ChoiceField label="Primary goal" htmlFor="ob-goal" value={demo.profile.goal} error={errors.goal} options={businessGoals} onChange={(goal) => update({ goal })} />
@@ -120,12 +120,12 @@ export function OnboardingFlow() {
           >
             <h1 className="text-3xl font-medium tracking-[-0.03em]">Share the records you already have.</h1>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Statements, receipts, invoices and spreadsheets are enough. Add a file, open the Bloom Fashion sample briefing, or come back to this after you look around.
+              Statements, receipts, invoices and spreadsheets are enough. Add a file, open the Bloom Fashion briefing, or come back to this later.
             </p>
             <fieldset className="grid gap-2">
               <legend className="text-sm font-medium">Setup</legend>
-              <SetupOption value="upload" current={demo.setupChoice} title="Add a file now" body="The file stays in this browser. It is not uploaded or extracted." onChange={(choice) => demo.setSetup(choice)} />
-              <SetupOption value="sample" current={demo.setupChoice} title="Open the Bloom Fashion briefing" body="See a finished sample read for a clothing business in November." onChange={(choice) => demo.setSetup(choice)} />
+              <SetupOption value="upload" current={demo.setupChoice} title="Add a file now" body="A statement, receipt, invoice, or spreadsheet you already have." onChange={(choice) => demo.setSetup(choice)} />
+              <SetupOption value="sample" current={demo.setupChoice} title="Open the Bloom Fashion briefing" body="A finished November read for a clothing business." onChange={(choice) => demo.setSetup(choice)} />
               <SetupOption value="skip" current={demo.setupChoice} title="Look around first" body="You can hand the analyst a file later." onChange={(choice) => demo.setSetup(choice)} />
             </fieldset>
             {errors.setup ? (
@@ -160,12 +160,12 @@ export function OnboardingFlow() {
                       ? demo.files.map((file) => file.name).join(", ")
                       : "Upload selected, no file added yet"
                     : demo.setupChoice === "sample"
-                      ? "Bloom Fashion sample"
+                      ? "Bloom Fashion briefing"
                       : "Skip for now"
                 }
                 onEdit={() => demo.setStep(2)}
               />
-              {plan ? <SummaryRow label="Plan" value={`${plan.name} · proposed, payment is not collected`} /> : null}
+              {plan ? <SummaryRow label="Plan" value={plan.name} /> : null}
             </dl>
             <div className="flex flex-wrap gap-2">
               <Button type="button" variant="secondary" onClick={() => demo.setStep(2)}>
@@ -263,7 +263,7 @@ function OnboardingFiles() {
                 size: file.size,
                 typeLabel: file.name.split(".").pop()?.toUpperCase() ?? "FILE",
                 status: "selected",
-                message: "Selected during setup. Not uploaded.",
+                message: "Added",
               },
             ]);
           }}

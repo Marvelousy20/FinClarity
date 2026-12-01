@@ -22,7 +22,7 @@ async function ReportBody({ params }: { params: Promise<{ slug: string }> }) {
 
 export default function ReportPage({ params }: { params: Promise<{ slug: string }> }) {
   return (
-    <Suspense fallback={<p className="text-sm text-muted-foreground">Loading the sample report…</p>}>
+    <Suspense fallback={<p className="text-sm text-muted-foreground">Loading the report…</p>}>
       <ReportBody params={params} />
     </Suspense>
   );

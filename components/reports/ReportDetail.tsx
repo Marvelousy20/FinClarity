@@ -21,7 +21,7 @@ export function ReportDetail({ slug }: { slug: string }) {
   return (
     <article data-report className="grid gap-8">
       <PageHeader eyebrow={report.period} title={report.name} description={report.description} />
-      <DemoNote>{report.generated}. A formal statement needs records beyond this bank-statement sample.</DemoNote>
+      <DemoNote>{report.generated}. Estimated figures. A formal statement needs a full set of accounting records.</DemoNote>
       <div className="flex flex-wrap gap-2 print:hidden">
         <Button type="button" onClick={() => downloadReport(slug)}>
           Export CSV
@@ -93,9 +93,9 @@ export function ReportDetail({ slug }: { slug: string }) {
 
       {slug === "financial-forecast" ? (
         <div className="grid gap-4 border border-border bg-surface p-5 text-sm leading-relaxed">
-          <p>A forecast model is not connected. There is no generated prediction on this page.</p>
+          <p>This page shows one scenario from the November figures.</p>
           <p>
-            The decision simulator can show one scenario from the November sample. With 10% revenue growth, ₦150,000 of extra salaries, ₦50,000 of extra advertising and no other extra cost, projected profit is {formatMoney(scenario.projectedProfit)}.
+            With 10% revenue growth, ₦150,000 of extra salaries, ₦50,000 of extra advertising and no other extra cost, projected profit is {formatMoney(scenario.projectedProfit)}.
           </p>
           <Link href="/dashboard/simulator" className="link-underline font-medium">
             Edit that scenario

@@ -3,7 +3,7 @@ import { Pricing } from "@/components/sections/Pricing";
 
 export const metadata: Metadata = {
   title: "Pricing",
-  description: "Proposed monivvia plans. Payment is not collected in this demo.",
+  description: "Free, Business, and Pro pricing for monivvia.",
 };
 
 export default function PricingPage() {

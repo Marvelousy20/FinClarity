@@ -13,7 +13,7 @@ export function CTA() {
           Know your numbers. Grow your business.
         </h2>
         <p className="mt-6 max-w-md text-[17px] leading-relaxed text-white/70">
-          Upload the records you already have, or open the Bloom Fashion sample briefing. Payment is not collected.
+          Upload the records you already have, or open the Bloom Fashion briefing.
         </p>
         <div className="mt-8">
           <Button href={siteConfig.primaryCta.href} variant="inverse" size="lg" arrow>

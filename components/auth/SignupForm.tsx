@@ -32,9 +32,7 @@ export function SignupForm() {
         <p className="eyebrow">Create account</p>
         <h1 className="mt-3 text-3xl font-medium tracking-[-0.03em]">Meet your analyst.</h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          {planName
-            ? `The account lives in this browser only. Your password is not saved. Payment is not collected, including the ${planName} plan you selected.`
-            : "The account lives in this browser only. Your password is not saved. Payment is not collected."}
+          {planName ? `You are starting on the ${planName} plan.` : "Create an account and open your first briefing."}
         </p>
       </div>
       <form
@@ -58,7 +56,7 @@ export function SignupForm() {
         <Field label="Email" htmlFor="signup-email" error={errors.email}>
           <input value={email} onChange={(event) => setEmail(event.target.value)} className={controlClass} autoComplete="email" />
         </Field>
-        <Field label="Password" htmlFor="signup-password" error={errors.password} hint="Checked on this page only. Not stored.">
+        <Field label="Password" htmlFor="signup-password" error={errors.password} hint="At least 8 characters.">
           <input type="password" value={password} onChange={(event) => setPassword(event.target.value)} className={controlClass} autoComplete="new-password" />
         </Field>
         <Field label="Confirm password" htmlFor="signup-confirm" error={errors.confirm}>
@@ -67,7 +65,7 @@ export function SignupForm() {
         <Button type="submit">Continue</Button>
       </form>
       <p className="text-sm text-muted-foreground">
-        Already created a demo account?{" "}
+        Already have an account?{" "}
         <Link href="/login" className="link-underline text-foreground">
           Sign in
         </Link>

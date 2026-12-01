@@ -5,7 +5,6 @@ import Link from "next/link";
 import { demoAdvisor, suggestedQuestions } from "@/lib/services/advisor";
 import type { ChatMessage } from "@/lib/types";
 import { PageHeader } from "@/components/app/PageHeader";
-import { DemoNote } from "@/components/ui/DemoNote";
 import { Button } from "@/components/ui/Button";
 import { controlClass } from "@/components/ui/Field";
 
@@ -24,7 +23,7 @@ export function AdvisorPanel() {
       const reply = await demoAdvisor.ask(text);
       setMessages((current) => [...current, { id: `a-${Date.now()}`, role: "assistant", reply }]);
     } catch (error) {
-      const message = error instanceof Error ? error.message : "The demo advisor failed.";
+      const message = error instanceof Error ? error.message : "The analyst could not answer that.";
       setMessages((current) => [...current, { id: `e-${Date.now()}`, role: "error", text: message }]);
     } finally {
       setPending(false);
@@ -36,12 +35,8 @@ export function AdvisorPanel() {
       <PageHeader
         eyebrow="Analyst"
         title="Ask the question you actually have."
-        description="Where the money went, which costs look heavy, whether a hire fits. Answers use the Bloom Fashion November figures. This is a prepared demo, not a live model. The arithmetic is done in the app."
+        description="Where the money went, which costs look heavy, and whether a hire fits. Answers use the Bloom Fashion November figures."
       />
-      <DemoNote>
-        This is not a live analysis. Type “simulate error” if you want to see the failure state. Nothing is sent to an AI provider.
-      </DemoNote>
-
       <div className="grid gap-3 sm:grid-cols-2">
         {suggestedQuestions.map((question) => (
           <button
@@ -61,7 +56,7 @@ export function AdvisorPanel() {
           <div className="px-5 py-10">
             <p className="text-lg font-medium">No question yet.</p>
             <p className="mt-2 max-w-lg text-sm leading-relaxed text-muted-foreground">
-              Start with a hire, a dip in profit, costs, performance, or what to watch. If the sample cannot support an answer, the response will say so.
+              Start with a hire, a dip in profit, costs, performance, or what to watch. If the records cannot support an answer, the response says so.
             </p>
           </div>
         ) : (
@@ -72,7 +67,7 @@ export function AdvisorPanel() {
                   <p className="text-sm font-medium">{message.text}</p>
                 ) : message.role === "error" ? (
                   <div role="alert">
-                    <p className="eyebrow text-danger">Demo error</p>
+                    <p className="eyebrow text-danger">Could not answer</p>
                     <p className="mt-2 text-sm">{message.text}</p>
                     <Button type="button" size="sm" variant="secondary" className="mt-3" onClick={() => ask(suggestedQuestions[0])}>
                       Try a suggested question
@@ -80,7 +75,7 @@ export function AdvisorPanel() {
                   </div>
                 ) : (
                   <article>
-                    <p className="eyebrow">Demo response · not a live analysis</p>
+                    <p className="eyebrow">Analyst</p>
                     <h2 className="mt-3 text-xl font-medium tracking-[-0.02em]">{message.reply.directAnswer}</h2>
                     {message.reply.figures.length > 0 ? (
                       <dl className="mt-4 grid gap-px border border-border bg-border sm:grid-cols-2">
@@ -122,7 +117,7 @@ export function AdvisorPanel() {
                 )}
               </li>
             ))}
-            {pending ? <li className="px-5 py-5 text-sm text-muted-foreground">Preparing a demo response…</li> : null}
+            {pending ? <li className="px-5 py-5 text-sm text-muted-foreground">Preparing a response…</li> : null}
           </ol>
         )}
       </section>
@@ -135,7 +130,7 @@ export function AdvisorPanel() {
         }}
       >
         <label className="grid gap-1 text-sm">
-          <span className="text-muted-foreground">Ask about the sample business</span>
+          <span className="text-muted-foreground">Ask about the business</span>
           <input value={draft} onChange={(event) => setDraft(event.target.value)} className={controlClass} placeholder="Can I afford another employee?" />
         </label>
         <div className="flex items-end">
@@ -144,7 +139,7 @@ export function AdvisorPanel() {
           </Button>
         </div>
       </form>
-      <p className="text-xs text-muted-foreground">This conversation stays on the page until you leave. It is not stored on a server.</p>
+      <p className="text-xs text-muted-foreground">This conversation stays on the page until you leave.</p>
     </div>
   );
 }

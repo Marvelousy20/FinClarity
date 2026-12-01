@@ -21,7 +21,7 @@ export function RevenueExpenseChart({ series = monthlySeries, activeId }: { seri
 
   return (
     <div>
-      <svg viewBox={`0 0 ${width} ${height}`} className="h-auto w-full" role="img" aria-label="Monthly revenue and operating expenses, June to November 2026, illustrative">
+      <svg viewBox={`0 0 ${width} ${height}`} className="h-auto w-full" role="img" aria-label="Monthly revenue and operating expenses, June to November 2026">
         {ticks.map((tick) => (
           <g key={tick}>
             <line x1={pad.left} x2={width - pad.right} y1={y(tick)} y2={y(tick)} stroke="rgba(20,28,36,0.12)" />

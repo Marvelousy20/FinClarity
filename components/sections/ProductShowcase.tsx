@@ -17,7 +17,7 @@ export function ProductShowcase() {
           index="05"
           label="The analyst"
           title="Ask the question. Get the finding."
-          description="The product leads with an answer a business owner can use. The Bloom Fashion sample stays underneath, so every finding has a figure you can check."
+          description="The product leads with an answer a business owner can use. Bloom Fashion sits underneath, so every finding has a figure you can check."
         />
         <ScaleIn className="mt-14 grid border border-border bg-surface lg:grid-cols-12">
           <div className="border-b border-border lg:col-span-5 lg:border-b-0 lg:border-r">
@@ -44,12 +44,12 @@ export function ProductShowcase() {
           </div>
           <div className="flex flex-col justify-between gap-8 p-6 sm:p-10 lg:col-span-7">
             <div>
-              <p className="eyebrow">Analyst · sample</p>
+              <p className="eyebrow">Analyst</p>
               <h3 className="mt-4 text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{active.question}</h3>
               <p className="mt-4 max-w-lg text-[17px] leading-relaxed text-muted-foreground">{active.answer}</p>
             </div>
             <p className="text-sm text-muted-foreground">
-              {active.evidence}. Illustrative sample. A live model is not connected, and a loan, a transfer, or an owner drawing stays out of estimated profit.
+              {active.evidence}. Loans, transfers, and owner drawings stay out of estimated profit.
             </p>
           </div>
         </ScaleIn>

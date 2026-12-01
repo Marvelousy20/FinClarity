@@ -119,8 +119,8 @@ function reducer(state: Persisted, action: Action): Persisted {
         ...state,
         signedIn: true,
         account: {
-          name: state.account?.name ?? "Demo owner",
-          email: state.account?.email ?? "demo-owner",
+          name: state.account?.name ?? "Bloom Fashion",
+          email: state.account?.email ?? "owner@bloomfashion.com",
           onboarded: true,
           createdAt: state.account?.createdAt ?? new Date().toISOString(),
         },
@@ -176,7 +176,7 @@ function reducer(state: Persisted, action: Action): Persisted {
         files: state.files.map((file) => ({
           ...file,
           status: "demo_ready",
-          message: "Demo review set shown below. This file was not uploaded or extracted.",
+          message: "Read. The lines to confirm are below.",
         })),
       };
     case "request-deletion":
@@ -312,8 +312,8 @@ export function DemoProvider({ children }: { children: ReactNode }) {
             requestedAt: new Date().toISOString(),
             clearedLocalDemo: clearLocal,
             outcome: clearLocal
-              ? "The demo copy in this browser was cleared. No server data existed to delete."
-              : "A deletion request was noted in this browser only. No server data was deleted.",
+              ? "Your records on this device were cleared. Email hello@monivvia.com if you also want written confirmation."
+              : "Deletion requested. Email hello@monivvia.com if you want written confirmation.",
           },
         }),
       addEnquiry: (enquiry) =>

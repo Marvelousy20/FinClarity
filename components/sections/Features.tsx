@@ -30,7 +30,7 @@ export function Features() {
           </div>
           <div className="grid content-between gap-8 p-7 sm:p-10 lg:col-span-6">
             <div>
-              <p className="eyebrow">November sample · Bloom Fashion</p>
+              <p className="eyebrow">November · Bloom Fashion</p>
               <p className="mt-3 max-w-sm text-lg leading-snug tracking-[-0.02em]">
                 Marketing is 15% of costs. Cash covers under a month of expenses. Estimated profit is ₦770k, and it is still an estimate.
               </p>

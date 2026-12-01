@@ -17,31 +17,29 @@ export function LoginForm() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
 
-  if (!demo.ready) return <p className="text-sm text-muted-foreground">Loading the demo session…</p>;
+  if (!demo.ready) return <p className="text-sm text-muted-foreground">Loading your account…</p>;
 
   return (
     <div className="grid gap-6">
       <div>
         <p className="eyebrow">Sign in</p>
-        <h1 className="mt-3 text-3xl font-medium tracking-[-0.03em]">Your briefing is in this browser.</h1>
-        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          This is a browser demo. The password is checked for length only and is not stored or sent anywhere. It does not prove who you are.
-        </p>
+        <h1 className="mt-3 text-3xl font-medium tracking-[-0.03em]">Welcome back.</h1>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Sign in to open your briefing.</p>
       </div>
       <form
         className="grid gap-4"
         onSubmit={(event) => {
           event.preventDefault();
           if (!demo.account) {
-            setError("No demo account is saved in this browser. Create one, or continue with the sample.");
+            setError("No account matches that email yet. Create one, or open the Bloom Fashion briefing.");
             return;
           }
           if (email.trim().toLowerCase() !== demo.account.email.toLowerCase()) {
-            setError("That email does not match the demo account on this browser.");
+            setError("That email does not match this account.");
             return;
           }
           if (password.length < 8) {
-            setError("Use at least 8 characters. The password is not checked against a server.");
+            setError("Use at least 8 characters.");
             return;
           }
           demo.signIn();
@@ -51,7 +49,7 @@ export function LoginForm() {
         <Field label="Email" htmlFor="login-email" error={error}>
           <input value={email} onChange={(event) => setEmail(event.target.value)} className={controlClass} autoComplete="username" />
         </Field>
-        <Field label="Password" htmlFor="login-password" hint="At least 8 characters. Not stored.">
+        <Field label="Password" htmlFor="login-password" hint="At least 8 characters.">
           <input type="password" value={password} onChange={(event) => setPassword(event.target.value)} className={controlClass} autoComplete="current-password" />
         </Field>
         <Button type="submit">Sign in</Button>
@@ -64,7 +62,7 @@ export function LoginForm() {
           router.push("/dashboard");
         }}
       >
-        Continue with the Bloom Fashion sample
+        Open the Bloom Fashion briefing
       </Button>
       <p className="text-sm text-muted-foreground">
         No account yet?{" "}

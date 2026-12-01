@@ -56,7 +56,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <nav className="px-3" aria-label="Application">
           {links}
         </nav>
-        <p className="mt-auto px-5 py-5 text-xs leading-relaxed text-muted-foreground">Read only. This demo does not move money.</p>
+        <p className="mt-auto px-5 py-5 text-xs leading-relaxed text-muted-foreground">monivvia reads your records. It does not move money.</p>
       </aside>
 
       {navOpen ? (
@@ -81,7 +81,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </button>
           <div className="min-w-0">
             <p className="truncate text-sm font-medium">{demo.ready ? demo.profile.name || "Business" : "Loading session"}</p>
-            <p className="truncate text-xs text-muted-foreground">Sample briefing</p>
+            <p className="truncate text-xs text-muted-foreground">November briefing</p>
           </div>
           <label className="ml-auto hidden items-center gap-2 text-sm sm:flex">
             <span className="text-muted-foreground">Period</span>
@@ -108,11 +108,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 setAccountOpen(false);
               }}
             >
-              Sample notices
+              Notices
             </button>
             {noticeOpen ? (
               <div className="absolute right-0 z-30 mt-2 w-80 border border-border bg-surface p-3 shadow-[var(--shadow)]">
-                <p className="eyebrow">Not live alerts</p>
+                <p className="eyebrow">This month</p>
                 <ul className="mt-3 grid gap-3">
                   {insights.map((insight) => (
                     <li key={insight.id}>

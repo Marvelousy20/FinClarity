@@ -11,7 +11,7 @@ export function Industries() {
           index="07"
           label="Industries"
           title="The questions change with the business."
-          description="A restaurant watches food cost. A clothing shop watches inventory. An agency watches which clients actually pay for the team. The sample business is a retailer, Bloom Fashion."
+          description="A restaurant watches food cost. A clothing shop watches inventory. An agency watches which clients actually pay for the team. Bloom Fashion, a clothing business, is the worked example."
         />
         <BentoGrid className="mt-14">
           {industryCases.map((item) => (

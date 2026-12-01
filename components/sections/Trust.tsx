@@ -11,7 +11,7 @@ export function Trust() {
             index="09"
             label="Trust"
             title="Financial records are sensitive. The product is built to read them, not to hold the money."
-            description="The notes below are design intentions and demo limits. They are not certifications, audits or regulatory approvals."
+            description="Your records are used to explain the business. You choose what is shared, and you can ask for them to be deleted."
           />
         </div>
         <ul className="border-t border-border lg:col-span-7">

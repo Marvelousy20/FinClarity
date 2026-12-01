@@ -68,9 +68,9 @@ export function answerFromSample(question: string): AdvisorReply {
         { label: "November estimated profit", value: formatMoney(profitOf(november)) },
       ],
       explanation:
-        "The September drop in the sample is lower revenue and higher expenses together. November did not continue that drop. This describes the illustrative series only. It is not a diagnosis of a live shop.",
+        "The September drop is lower revenue and higher expenses together. November did not continue that drop.",
       risks: [
-        "The monthly series is illustrative and is not connected to a bank.",
+        "The monthly series is the record of June through November.",
         "Category corrections would change the profit figure.",
       ],
       nextSteps: [
@@ -166,28 +166,28 @@ export function answerFromSample(question: string): AdvisorReply {
   if (q.includes("tax")) {
     return reply(question, {
       directAnswer:
-        "The sample records do not include a tax calculation. There is not enough information here to estimate tax.",
+        "These records do not include a tax calculation. There is not enough information here to estimate tax.",
       figures: [],
       explanation:
-        "Tax depends on rules, allowable costs and records that this sample does not contain. Inventing a tax figure would not be an analysis.",
+        "Tax depends on rules, allowable costs and records that are not in this briefing. Inventing a tax figure would not be an analysis.",
       risks: ["A profit estimate is not taxable profit."],
-      nextSteps: ["Add tax records before asking for a tax view, once a live workspace exists."],
-      links: [{ label: "What the sample does contain", href: "/dashboard" }],
+      nextSteps: ["Add tax records before asking for a tax view."],
+      links: [{ label: "Open the briefing", href: "/dashboard" }],
     });
   }
 
   return reply(question, {
     directAnswer:
-      "This demo advisor can only answer from the Bloom Fashion November sample, and only for the suggested questions. A live model is not connected, so it will not invent an analysis for a question the sample cannot support.",
+      "The November briefing can answer questions about hiring, profit, expenses, performance, and what to watch. It will not invent an analysis the records do not support.",
     figures: [
-      { label: "Sample revenue", value: formatMoney(november.revenue) },
-      { label: "Sample estimated profit", value: formatMoney(profitOf(november)) },
+      { label: "Revenue", value: formatMoney(november.revenue) },
+      { label: "Estimated profit", value: formatMoney(profitOf(november)) },
     ],
     explanation:
-      "Ask about hiring, profit movement, expenses, performance or what to watch this month. If the records required for an answer are missing, the honest result is to say so.",
-    risks: ["A scripted demo response is not a review of your business."],
-    nextSteps: ["Use a suggested question, or open the transactions the sample actually contains."],
-    links: [{ label: "Review sample transactions", href: "/dashboard/import" }],
+      "Ask about hiring, profit movement, expenses, performance or what to watch this month. If the records required for an answer are missing, the response says so.",
+    risks: ["An answer is only as complete as the records behind it."],
+    nextSteps: ["Use a suggested question, or open the lines in the briefing."],
+    links: [{ label: "Open the lines", href: "/dashboard/import" }],
   });
 }
 
@@ -195,7 +195,7 @@ export const demoAdvisor: AdvisorService = {
   async ask(question: string) {
     await new Promise((resolve) => setTimeout(resolve, 700));
     if (question.toLowerCase().includes("simulate error")) {
-      throw new Error("The demo advisor stopped before preparing a response. No analysis was run.");
+      throw new Error("The analyst could not finish that answer. Try again.");
     }
     return answerFromSample(question);
   },

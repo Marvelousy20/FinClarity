@@ -20,7 +20,7 @@ export default function AboutPage() {
         <p className="text-[17px] leading-relaxed text-muted-foreground">{siteConfig.brand.description}</p>
         <div className="grid gap-6 text-[15px] leading-relaxed text-foreground/85">
           <p>
-            monivvia is a virtual financial analyst for owners of retail, food, service, e-commerce and beauty businesses, and for growing companies that do not yet have a full-time analyst. You upload the statements, receipts, invoices and spreadsheets the business already produces. The product is Nigeria-first. The sample currency is the naira.
+            monivvia is a virtual financial analyst for owners of retail, food, service, e-commerce and beauty businesses, and for growing companies that do not have a full-time analyst. You upload the statements, receipts, invoices and spreadsheets the business already produces. The product is built for Nigeria, and the currency is the naira.
           </p>
           <p>
             The briefing answers where money is going, which costs look heavy, what could hurt cash, and how profit could improve. A bank balance is kept apart from profit. Loans, transfers, owner drawings and personal spending stay out of the operating result, and anything uncertain waits until you confirm it.
@@ -29,7 +29,7 @@ export default function AboutPage() {
             Totals are produced in software, then explained in plain language with the lines underneath. The explanation is not an audit, and incomplete figures stay labelled as estimates.
           </p>
           <p>
-            monivvia does not move, hold, lend or invest money. It does not connect to a bank in this version. Prices on the site are a hypothesis, and this demo does not take payment.
+            monivvia reads the records you provide. It does not move, hold, lend or invest money. Questions go to hello@monivvia.com.
           </p>
         </div>
         <div className="flex flex-wrap gap-3">
